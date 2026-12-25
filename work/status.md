@@ -16,10 +16,8 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted: the steps of the
 workflow, one after the other (1 to 8). This includes the review criteria and
-which files `work/` really needs. Steps 1
-and 2 are settled. For step 3, spec review
-by the AI, the criteria and the procedure are settled. Next: how findings are
-handled in step 3.
+which files `work/` really needs. Steps 1 to 3 are settled. Next: step 4, spec
+review by the human.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.

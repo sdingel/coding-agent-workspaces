@@ -155,25 +155,26 @@ This is not yet the approval of the spec (step 4).
   the other, in the given order. It briefly records the result for each
   question, even if there are no findings, and reports all findings together
   at the end, with duplicates merged.
+- The human is involved in every change, because the human is responsible for
+  the spec. The AI does not loop through steps 2 and 3 on its own. (For the
+  implementation, which is the AI's responsibility, this can be different.)
+- The review session discusses all findings with the human. For each finding,
+  the human says how to fix it or to leave it as is.
+- The result is saved in `work/spec-review-findings.md`: the list of changes to
+  make, and the findings that were left as is, so that the next review does not
+  raise them again.
+- If there is anything to change, the workflow goes back to step 2 in a new
+  session, with this file as input. `work/status.md` states that step 2 was
+  entered from the review. Afterwards there is another review.
+- If there is nothing to change, step 4 follows.
+- The AI starts new sessions itself if the tool supports it. Otherwise it asks
+  the human to do so.
 - Whether the code review (step 6) works the same way is decided there.
 
 ## Proposals, not agreed yet
 
 Reviews, to be discussed with steps 4, 6 and 7:
 
-- Handling of findings (3): the AI loops through steps 2 and 3 on its own until
-  the reviewer has no more findings it can resolve.
-  - The AI resolves findings itself as long as this does not change what was
-    agreed with the human.
-  - All other findings are collected and discussed with the human after the
-    loop. For each one the human says how to fix it or to leave it as is.
-  - `work/review.md` records findings and outcomes, so that later rounds do not
-    raise accepted ones again.
-  - After three rounds at most, the AI turns to the human.
-  - Every round runs in a new session, as agreed. The AI starts it itself if
-    the tool supports this. Otherwise the human starts it. The new session
-    knows only what has been committed and pushed, and reports its findings in
-    `work/review.md`.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
