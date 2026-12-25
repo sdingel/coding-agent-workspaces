@@ -72,6 +72,11 @@ everyone can still talk to the AI in their own language.
    too minor for the spec, e.g. "Button X is red". The implementation normally
    does not read the ticket again.
 
+5. **A new session starts whenever the role changes.** Steps 1 and 2 share a
+   session (author), and so do steps 3 and 4 (reviewer). Going back from step 3
+   or 4 to step 2 is a change of role, too. Steps 5 to 8 are decided when we
+   discuss them.
+
 ## Ground rules for `AGENTS.md`
 
 1. The human is responsible for the spec, the AI for the implementation.
@@ -189,9 +194,6 @@ This is not yet the approval of the spec (step 4).
 
 To be discussed:
 
-- Sessions: a new session starts whenever the role changes. Steps 1 and 2 share
-  a session (author), and so do steps 3 and 4 (reviewer). Steps 5 to 8 are
-  decided when we discuss them.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
   sensitive spots in the pull request complete?
