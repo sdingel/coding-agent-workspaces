@@ -170,10 +170,10 @@ Reviews, to be discussed with steps 4, 6 and 7:
   - `work/review.md` records findings and outcomes, so that later rounds do not
     raise accepted ones again.
   - After three rounds at most, the AI turns to the human.
-  - Every round needs a fresh view. To avoid starting each one by hand, the
-    reviewer may be a subagent that knows only the files, if the tool supports
-    it. Otherwise it is a new session. This would relax the rule that the
-    review always takes place in a new session.
+  - Every round runs in a new session, as agreed. The AI starts it itself if
+    the tool supports this. Otherwise the human starts it. The new session
+    knows only what has been committed and pushed, and reports its findings in
+    `work/review.md`.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
