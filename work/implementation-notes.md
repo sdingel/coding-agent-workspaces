@@ -130,14 +130,29 @@ and concerns. It drafts a complete proposal only if the human asks for one.
 The step ends with the human's agreement that everything has been discussed.
 This is not yet the approval of the spec (step 4).
 
+### Step 3: Spec review by the AI
+
+- The review always takes place in a new session that knows only the files, not
+  the dialog. This gives a fresh view and shows whether the process works.
+- It is fine if the review questions decisions whose reason is not written
+  down. If this becomes too annoying in practice, we will reconsider it.
+- Review criteria: still under discussion, see the proposals below.
+
 ## Proposals, not agreed yet
 
 Reviews, to be discussed with steps 3, 4, 6 and 7:
 
-- AI spec review (3): clear, consistent and as simple as possible? Fits the
-  ticket and the project goals? Too detailed? Important decision missing?
-  Missing details are not a finding. Is everything from the ticket covered by
-  the spec or the notes? This also matters if the spec did not change.
+- AI spec review (3), criteria under discussion:
+  - From the concept: consistent, clear, simple, in line with the project
+    goals, compliant with the security requirements.
+  - From the dialog so far: not too detailed, no important decision missing
+    (missing details are not a finding), everything from the ticket covered by
+    the spec or the implementation notes.
+  - New ideas: could the goal be reached in a simpler way? Can one tell whether
+    a requirement is met? Does the change have side effects on existing
+    features or stored data? Is each fact stated only once, with the same terms
+    everywhere? Are important decisions justified? Do the implementation notes
+    contain anything that belongs in the spec?
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
