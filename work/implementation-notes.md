@@ -108,25 +108,29 @@ everyone can still talk to the AI in their own language.
 The step always ends with the human's explicit approval of the ticket, even if
 the AI considers the ticket clear and small enough from the start.
 
-## Proposals, not agreed yet
+### Step 2: Update the spec
 
-Step 2: Update the spec
+The human and the AI develop the spec change together in an open dialog. The
+AI does not draft a finished proposal and then ask the human about every
+detail. The dialog starts with goals and ideas and becomes more detailed
+naturally towards the end. The AI contributes its own thoughts, alternatives
+and concerns. It drafts a complete proposal only if the human asks for one.
 
-1. Read the ticket, the affected spec files, and as much code as needed to
-   judge feasibility.
-2. Determine what has to change in the spec. Suggest a new file if a topic is
-   missing according to the rule of thumb.
-3. Clarify open questions with the human, one at a time, each with a
-   recommendation. Ask only what the human should decide.
-4. Write the spec changes.
-5. Save all other information from the ticket and the dialog that matters for
-   the implementation in `work/implementation-notes.md`. Nothing is dropped
-   silently. If in doubt, suggest where it belongs.
-6. Summarize the spec changes and the implementation notes. If the spec does
-   not change, say so and give the reason in one sentence.
+- As a basis, the AI reads the ticket, the affected spec files, and as much
+  code as needed to judge feasibility.
+- If a topic is missing in the spec according to the rule of thumb, the AI
+  suggests a new file.
+- The results go into the spec. All other information from the ticket and the
+  dialog that matters for the implementation is saved in
+  `work/implementation-notes.md`. Nothing is dropped silently. If in doubt,
+  the AI suggests where it belongs.
+- At the end, the AI summarizes the spec changes and the implementation notes.
+  If the spec does not change, it says so and gives the reason in one sentence.
 
 The step ends with the human's agreement that everything has been discussed.
 This is not yet the approval of the spec (step 4).
+
+## Proposals, not agreed yet
 
 Reviews, to be discussed with steps 3, 4, 6 and 7:
 

@@ -4,7 +4,7 @@ Ticket: https://github.com/sdingel/coding-agent-workspaces/issues/1
 
 ## Steps
 
-- [x] Agree on the form of the spec (decisions in `notes.md`)
+- [x] Agree on the form of the spec (decisions in `implementation-notes.md`)
 - [ ] Settle the open questions below
 - [ ] Create the scaffold: `AGENTS.md`, `CLAUDE.md`, `spec/`, `process/`, templates for `work/`
 
@@ -16,8 +16,8 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted: the steps of the
 workflow, one after the other (1 to 8). This includes the review criteria and
-which files `work/` really needs. Step 1 is
-settled. Next: step 2, update the spec.
+which files `work/` really needs. Steps 1
+and 2 are settled. Next: step 3, spec review by the AI.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.
