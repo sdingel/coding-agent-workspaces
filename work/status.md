@@ -1,21 +1,22 @@
-# Ticket 1: Project scaffold for spec-driven development
+# Status
 
-Ticket: https://github.com/sdingel/coding-agent-workspaces/issues/1
+- **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/1
+- **Current step:** The draft of the scaffold is complete and waits for the
+  human's review.
 
-## Steps
+This ticket defines the workflow, so it did not follow it from the start.
 
-- [x] Agree on the form of the spec (decisions in `implementation-notes.md`)
-- [ ] Settle the open questions below
-- [ ] Create the scaffold: `AGENTS.md`, `CLAUDE.md`, `spec/`, `process/`, templates for `work/`
+## Approvals and reviews
 
-## Approvals
-
-None yet.
+| What | Commit |
+| --- | --- |
+| Draft reviewed by the AI in a new session | - |
+| Draft approved by the human | - |
 
 ## Open questions
 
-All steps of the workflow (1 to 8) are settled. Still open before the scaffold
-is drafted: is there documentation in addition to the process files?
+- `work/implementation-notes.md` still holds all decisions. Delete it once the
+  draft has been checked against it.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.

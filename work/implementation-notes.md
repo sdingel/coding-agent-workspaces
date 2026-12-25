@@ -334,7 +334,7 @@ CI should run the full build with all tests on every push to a branch, not only
 for pull requests, because the pull request is created only in step 8. The
 scaffold mentions this as a hint; the setup itself depends on the language.
 
-## Proposals, not agreed yet
+## Documentation and sessions
 
 - Documentation: no separate documentation. The files in `process/` are written
   for humans and the AI alike and give a short reason where a rule is not
