@@ -46,8 +46,23 @@ everyone can still talk to the AI in their own language.
    not a list of what must be.
 7. **Rule of thumb for what to specify:** "Specify what a developer needs to
    know to understand the project, and what the AI must not decide on its own.
-   Leave everything else to the implementation." It is accompanied by a short
-   list of ideas, e.g. data model or interfaces.
+   Leave everything else to the implementation." It is accompanied by this
+   list of ideas, which goes into `process/`. Nothing in it is mandatory:
+
+   | Topic | Worth specifying when, for example |
+   | --- | --- |
+   | Domain terms | terms are ambiguous or need explaining |
+   | Features and rules | behavior matters to users |
+   | Data model | data is stored permanently |
+   | Interfaces | other systems depend on them |
+   | User interface | layout or interaction follows a specific idea |
+   | Security | there are users, permissions or sensitive data |
+   | Technical decisions | a choice should not change freely |
+   | Libraries | the human wants to decide which ones are used |
+
+   If a project specifies its libraries, a new one is a spec change: the
+   implementation goes back to step 2. The spec says whether the list is
+   complete or names only the important ones.
 
 ## Workflow
 
