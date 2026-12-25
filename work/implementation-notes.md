@@ -100,15 +100,17 @@ everyone can still talk to the AI in their own language.
 
 ## Ground rules for `AGENTS.md`
 
-1. The human is responsible for the spec, the AI for the implementation.
+1. The human is responsible for the spec, the AI for the implementation. The
+   AI must not assume that the human checks any particular part of the code.
 2. The spec is binding. It changes only with the human's approval, and always
    before the code. `AGENTS.md` and `process/` also change only with the
    human's approval.
 3. The spec leaves gaps on purpose. The AI decides such details itself and
    records them only in the code.
-4. The AI asks first if a change is expensive or hard to reverse, or if it
-   changes existing behavior that neither the spec nor the implementation
-   notes ask to change.
+4. The AI makes only unimportant decisions on its own and asks about important
+   ones. In particular, it asks first if a change is expensive or hard to
+   reverse, or if it changes existing behavior that neither the spec nor the
+   implementation notes ask to change.
 5. Every change starts with a ticket and is made on its own branch, named
    after the ticket number and a few keywords. Every commit message contains
    the ticket number. The change reaches `main` only through a pull request
@@ -275,11 +277,18 @@ This is not yet the approval of the spec (step 4).
 - If the code review finds a problem in the spec itself, the human decides, and
   the workflow goes back to step 2 with `work/spec-change-requests.md`.
 
+### Step 7: Review and test by the human
+
+- The human tries out the result and reads the parts of the code they consider
+  critical. They alone decide what to check. There is no fixed list.
+- The AI can give hints, such as "the core of the new algorithm is in file X".
+- The step is a dialog, like all others.
+
 ## Proposals, not agreed yet
 
 To be discussed:
 
-- Human review (7): try out the result; read the code in sensitive areas
-  (security, changes to stored data, money; adjustable per project); spot
-  checks elsewhere. The AI lists sensitive spots and anything it was unsure
-  about in the pull request.
+- Way back from step 7: if a finding affects the spec, go back to step 2 with
+  `work/spec-change-requests.md`. Otherwise save it in
+  `work/implementation-notes.md` and go back to step 5. Then step 6 reviews the
+  correction, and step 7 follows again.
