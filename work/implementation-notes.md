@@ -161,6 +161,19 @@ This is not yet the approval of the spec (step 4).
 
 Reviews, to be discussed with steps 4, 6 and 7:
 
+- Handling of findings (3): the AI loops through steps 2 and 3 on its own until
+  the reviewer has no more findings it can resolve.
+  - The AI resolves findings itself as long as this does not change what was
+    agreed with the human.
+  - All other findings are collected and discussed with the human after the
+    loop. For each one the human says how to fix it or to leave it as is.
+  - `work/review.md` records findings and outcomes, so that later rounds do not
+    raise accepted ones again.
+  - After three rounds at most, the AI turns to the human.
+  - Every round needs a fresh view. To avoid starting each one by hand, the
+    reviewer may be a subagent that knows only the files, if the tool supports
+    it. Otherwise it is a new session. This would relax the rule that the
+    review always takes place in a new session.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
