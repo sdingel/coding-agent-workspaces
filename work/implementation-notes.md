@@ -98,9 +98,8 @@ everyone can still talk to the AI in their own language.
    existing code. If the human wants to prescribe something, it goes into the
    spec as a technical decision, following the rule of thumb.
 
-7. **`work/spec-change-requests.md` stays until the merge.** Each entry is
-   marked as open, done or declined, so that no change is made twice and
-   declined ones are not raised again.
+7. **`work/spec-change-requests.md` contains only changes to make.** Each entry
+   is marked as open or done, so that no change is made twice.
 
 ## Ground rules for `AGENTS.md`
 
@@ -202,9 +201,12 @@ This is not yet the approval of the spec (step 4).
   implementation, which is the AI's responsibility, this can be different.)
 - The review session discusses all findings with the human. For each finding,
   the human says how to fix it or to leave it as is.
-- The result is saved in `work/spec-change-requests.md`: the list of changes to
-  make, and the findings that were left as is, so that the next review does not
-  raise them again.
+- If something is left as is, the spec is extended by a short explanation why.
+  Otherwise every later review of this part would find it again. If the finding
+  is simply wrong, nothing needs to be done, unless the misunderstanding shows
+  that the spec is unclear.
+- The changes to make, including such explanations, are saved in
+  `work/spec-change-requests.md`.
 - If there is anything to change, the workflow goes back to step 2 in a new
   session, with this file as input. `work/status.md` states that step 2 was
   entered from the review. Afterwards there is another review.
@@ -308,4 +310,12 @@ This is not yet the approval of the spec (step 4).
 
 To be discussed:
 
+- What the AI reviews read (3 and 6): the subject of the review is the diff.
+  The rest is context.
+  - Spec review: the whole spec is read, because contradictions show up only in
+    context and the spec is short.
+  - Code review: the diff, the spec, and the related code, found with the help
+    of `ARCHITECTURE.md`. Not the whole code.
+  - Problems in unchanged parts are not findings of this review. The AI
+    mentions them to the human, who can create a ticket for them.
 - Step 8, merge.
