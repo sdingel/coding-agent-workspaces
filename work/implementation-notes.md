@@ -258,6 +258,12 @@ To be discussed:
   Decisions that could equally well go either way are not a finding.
 - If the code review finds a problem in the spec itself, the human decides, and
   the workflow goes back to step 2 with `work/spec-change-requests.md`.
+- Code style: no `guidelines/` directory and no style document. The code is the
+  AI's responsibility. Formatting is left to a formatter and linter, which
+  each project chooses together with `./check`. Otherwise new code follows the
+  existing code. If the human wants to prescribe something, it goes into the
+  spec as a technical decision, following the rule of thumb. Ground rule 2
+  would no longer mention `guidelines/`.
 - Human review (7): try out the result; read the code in sensitive areas
   (security, changes to stored data, money; adjustable per project); spot
   checks elsewhere. The AI lists sensitive spots and anything it was unsure
