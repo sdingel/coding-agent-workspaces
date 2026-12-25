@@ -224,24 +224,40 @@ This is not yet the approval of the spec (step 4).
     explained at least in a code comment that the reviewer can read. They do
     not have to go into the spec, because the spec is kept short on purpose.
 
+### Step 6: Checks and code review by the AI
+
+- Automated checks run first. Then the review starts in a new session. It does
+  not read the implementation notes, which have been deleted by then.
+- The code is the AI's responsibility, so the AI goes through the rounds of
+  review and correction on its own.
+- The review is a dialog between the implementer session and the reviewer
+  session. Both stay the same across all rounds.
+- The dialog takes place in `work/code-review.md`, so it works with any tool,
+  survives the sessions, and the human can read along. The reviewer adds
+  findings, the implementer fixes them or objects with a reason, and the
+  reviewer checks the fix or responds to the objection.
+- Only the reviewer closes a finding. If an objection is convincing but the
+  reason is not visible in the code, it is added as a code comment.
+- If they do not agree on a finding after two exchanges, the human decides.
+
 ## Proposals, not agreed yet
 
 To be discussed:
 
-- AI code review (6): fulfills the spec, essentials tested? Secure?
-  Simple, no duplicates? Behavior changes nobody asked for? Is the list of
-  sensitive spots in the pull request complete?
-  The review does not question decisions that could equally well go either
-  way, and it does not read the implementation notes (see step 5).
-  Handling of findings: a dialog between the implementer session and the
-  reviewer session. Both stay the same across all rounds.
-  - The dialog takes place in `work/code-review.md`, so it works with any tool,
-    survives the sessions, and the human can read along. The reviewer adds
-    findings, the implementer fixes them or objects with a reason, and the
-    reviewer checks the fix or responds to the objection.
-  - Only the reviewer closes a finding. If an objection is convincing but the
-    reason is not visible in the code, it is added as a code comment.
-  - If they do not agree on a finding after two exchanges, the human decides.
+- AI code review (6), guiding questions, answered one after the other in one
+  session as in step 3:
+  1. **Does it do what the spec asks for?** Is everything that is new in the
+     spec implemented and are the essentials tested? Has any other behavior
+     changed that nobody would expect?
+  2. **Is it secure?**
+  3. **Is it simple?** Is there anything duplicate or unnecessary? Does it fit
+     the style of the existing code?
+  4. **Is it understandable without prior knowledge?** Are unusual decisions
+     explained in comments? Does `ARCHITECTURE.md` still match?
+
+  Decisions that could equally well go either way are not a finding.
+- If the code review finds a problem in the spec itself, the human decides, and
+  the workflow goes back to step 2 with `work/spec-change-requests.md`.
 - Human review (7): try out the result; read the code in sensitive areas
   (security, changes to stored data, money; adjustable per project); spot
   checks elsewhere. The AI lists sensitive spots and anything it was unsure
