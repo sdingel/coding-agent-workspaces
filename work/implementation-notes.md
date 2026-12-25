@@ -77,12 +77,18 @@ everyone can still talk to the AI in their own language.
    or 4 to step 2 is a change of role, too. Steps 5 to 8 are decided when we
    discuss them.
 
+6. **No `guidelines/` directory and no style document.** The code is the AI's
+   responsibility. Formatting is left to a formatter and linter, which each
+   project chooses together with `./check`. Otherwise new code follows the
+   existing code. If the human wants to prescribe something, it goes into the
+   spec as a technical decision, following the rule of thumb.
+
 ## Ground rules for `AGENTS.md`
 
 1. The human is responsible for the spec, the AI for the implementation.
 2. The spec is binding. It changes only with the human's approval, and always
-   before the code. `AGENTS.md`, `process/` and `guidelines/` also change only
-   with the human's approval.
+   before the code. `AGENTS.md` and `process/` also change only with the
+   human's approval.
 3. The spec leaves gaps on purpose. The AI decides such details itself and
    records them only in the code.
 4. The AI asks first if a change is expensive or hard to reverse, or if it
@@ -239,13 +245,8 @@ This is not yet the approval of the spec (step 4).
 - Only the reviewer closes a finding. If an objection is convincing but the
   reason is not visible in the code, it is added as a code comment.
 - If they do not agree on a finding after two exchanges, the human decides.
-
-## Proposals, not agreed yet
-
-To be discussed:
-
-- AI code review (6), guiding questions, answered one after the other in one
-  session as in step 3:
+- Guiding questions, answered one after the other as in step 3, may be extended
+  later:
   1. **Does it do what the spec asks for?** Is everything that is new in the
      spec implemented and are the essentials tested? Has any other behavior
      changed that nobody would expect?
@@ -258,12 +259,11 @@ To be discussed:
   Decisions that could equally well go either way are not a finding.
 - If the code review finds a problem in the spec itself, the human decides, and
   the workflow goes back to step 2 with `work/spec-change-requests.md`.
-- Code style: no `guidelines/` directory and no style document. The code is the
-  AI's responsibility. Formatting is left to a formatter and linter, which
-  each project chooses together with `./check`. Otherwise new code follows the
-  existing code. If the human wants to prescribe something, it goes into the
-  spec as a technical decision, following the rule of thumb. Ground rule 2
-  would no longer mention `guidelines/`.
+
+## Proposals, not agreed yet
+
+To be discussed:
+
 - Human review (7): try out the result; read the code in sensitive areas
   (security, changes to stored data, money; adjustable per project); spot
   checks elsewhere. The AI lists sensitive spots and anything it was unsure

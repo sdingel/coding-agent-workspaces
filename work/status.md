@@ -16,9 +16,8 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted: the steps of the
 workflow, one after the other (1 to 8). This includes the review criteria and
-which files `work/` really needs. Steps 1 to 5 are settled. For step 6,
-checks and code review by the AI, the dialog in `work/code-review.md` is
-settled. Next: the guiding questions for step 6.
+which files `work/` really needs. Steps 1 to 6 are settled. Next:
+step 7, partial review and test by the human.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.
