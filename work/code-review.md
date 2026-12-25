@@ -1,6 +1,6 @@
 # Code review
 
-Reviewed commit: af872ba (first round: 65a417c)
+Reviewed commit: 2517d2a (earlier rounds: 65a417c, af872ba)
 
 Subject: the scaffold draft, as described in `work/status.md`. All findings except
 the note in finding 1 were written down before reading
@@ -66,7 +66,7 @@ already in the notes themselves.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
 - **Reviewer:** Fix checked. Closed.
 
-### 3. A missing `work/` does not always mean a new change (open)
+### 3. A missing `work/` does not always mean a new change (closed)
 
 `AGENTS.md`, "Workflow", high severity
 
@@ -95,6 +95,7 @@ already in the notes themselves.
   change starts with step 1".
 - **Implementer:** Right, fixed as suggested. Step 1 now also allows for an existing
   branch. The line in step 6 is rewrapped.
+- **Reviewer:** Fix checked. Closed.
 
 ### 4. Step 6 does not say who does what in which session (closed)
 
