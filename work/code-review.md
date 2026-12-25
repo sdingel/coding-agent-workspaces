@@ -1,6 +1,6 @@
 # Code review
 
-Reviewed commit: 65a417c
+Reviewed commit: af872ba (first round: 65a417c)
 
 Subject: the scaffold draft, as described in `work/status.md`. All findings except
 the note in finding 1 were written down before reading
@@ -33,7 +33,7 @@ already in the notes themselves.
 
 ## Findings
 
-### 1. The code reviewer cannot place changes that come from the notes (open)
+### 1. The code reviewer cannot place changes that come from the notes (closed)
 
 `process/6-code-review-ai.md`, question 1, medium severity
 
@@ -51,8 +51,9 @@ already in the notes themselves.
   from them. If such a change looks unintended, the reviewer asks the implementer
   instead of assuming an error. The implementer session still knows the notes.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
 
-### 2. After step 5, the spec review reports implemented details as missing (open)
+### 2. After step 5, the spec review reports implemented details as missing (closed)
 
 `process/3-spec-review-ai.md`, question 4, medium severity
 
@@ -63,6 +64,7 @@ already in the notes themselves.
   missing. Suggestion: add that after step 5, the code may also cover such details,
   because implemented notes have been deleted.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
 
 ### 3. A missing `work/` does not always mean a new change (open)
 
@@ -83,8 +85,16 @@ already in the notes themselves.
   history.
 - **Implementer:** Agreed. Check for a branch of the ticket first. An unmerged branch without
   `work/` is in step 8, and going back restores `work/` from the Git history. Approved by the human and fixed.
+- **Reviewer:** The two cases from the finding are solved, but the new rule is wrong
+  in another one. A branch can exist before step 1 has begun, for example if the
+  human creates it from the ticket on GitHub, or if the AI tool prepares it for the
+  session. It has no `work/` and no commits of its own, so by the wording it is "not
+  merged yet", and a new change would start in step 8. Suggestion: "There is a
+  branch without `work/`, but with commits that are not on `main`: the change is in
+  step 8", and "There is no branch, or it has no commits of its own yet: a new
+  change starts with step 1".
 
-### 4. Step 6 does not say who does what in which session (open)
+### 4. Step 6 does not say who does what in which session (closed)
 
 `AGENTS.md`, table and session rule; `process/6-code-review-ai.md`, medium severity
 
@@ -105,8 +115,10 @@ already in the notes themselves.
   Add `work/code-review.md` to "Read first", if it exists. Sessions notify each
   other if the tool supports it, otherwise the human passes it on.
 - **Implementer:** Agreed as suggested. `status.md` also states whose turn it is. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed. Cosmetic: in "Read first" of step 6, the last line
+  was not rewrapped. This can be fixed along with finding 3.
 
-### 5. "If the spec has not changed" can skip the human's approval (open)
+### 5. "If the spec has not changed" can skip the human's approval (closed)
 
 `process/2-update-spec.md`, "Next", medium severity
 
@@ -118,8 +130,9 @@ already in the notes themselves.
   `main`, so steps 3 and 4 would run again for nothing. Suggestion: "If the spec is
   the same as on `main` or as last approved by the human, ...".
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
 
-### 6. The results of the spec review have no place (open)
+### 6. The results of the spec review have no place (closed)
 
 `process/3-spec-review-ai.md` and `process/templates/status.md`, low severity
 
@@ -134,8 +147,10 @@ already in the notes themselves.
 - **Implementer:** Agreed on the row and on recording the results in `status.md`. Scope of a
   repeated review: the whole diff again, because the new session knows nothing about
   the earlier rounds and the spec is short. Approved by the human and fixed.
+- **Reviewer:** The reason for reviewing the whole diff again is convincing. Fix checked.
+  Closed.
 
-### 7. Step 8 does not cover problems when merging `main` (open)
+### 7. Step 8 does not cover problems when merging `main` (closed)
 
 `process/8-merge.md`, item 2, medium severity
 
@@ -146,8 +161,9 @@ already in the notes themselves.
   about them. Suggestion: continue only if the merge needs no corrections and all
   checks pass. Otherwise show it to the human, as in the second case.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
 
-### 8. The command for the checks is not written down for the AI (open)
+### 8. The command for the checks is not written down for the AI (closed)
 
 `process/README.md`, last section; `process/6-code-review-ai.md`, low severity
 
@@ -157,8 +173,9 @@ already in the notes themselves.
   command in `ARCHITECTURE.md`, and mention that in step 5, item 4.
 - **Implementer:** Agreed, but in `AGENTS.md` instead of `ARCHITECTURE.md`. Every session
   loads it, and `ARCHITECTURE.md` only describes the code. Approved by the human and fixed.
+- **Reviewer:** `AGENTS.md` is the better place. Fix checked. Closed.
 
-### 9. Rule 9 contradicts step 6 (open)
+### 9. Rule 9 contradicts step 6 (closed)
 
 `AGENTS.md`, rule 9; `process/README.md`, "The idea", low severity
 
@@ -168,8 +185,9 @@ already in the notes themselves.
   sessions discuss the code", and adjust "always in dialog with the AI" in the
   overview.
 - **Implementer:** Agreed. The human can still read along and join in at any time. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
 
-### 10. Small gaps around the templates (open)
+### 10. Small gaps around the templates (closed)
 
 `process/`, low severity
 
@@ -183,3 +201,4 @@ already in the notes themselves.
     does not say to record the approval, and the ticket is not in the repository.
     Suggestion: record a date instead of a commit, and mention it in step 1.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
+- **Reviewer:** Fix checked. Closed.
