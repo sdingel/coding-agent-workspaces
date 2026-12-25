@@ -1,8 +1,10 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/1
-- **Current step:** review of the scaffold draft by the human
-- **Next:** step 8, merge
+- **Current step:** AI review of the changes from the human's review
+  (`work/spec-change-requests.md`)
+- **Whose turn it is:** reviewer
+- **Next:** approval by the human, then step 8, merge
 
 This ticket defines the workflow, so it could not follow it from the start. The
 change consists only of documents, so steps 3 and 6 are combined into one review.
@@ -33,8 +35,6 @@ change consists only of documents, so steps 3 and 6 are combined into one review
 | Draft approved by the human | - |
 
 ## Open questions
-
-- `work/implementation-notes.md` is deleted after the review, before the merge.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.

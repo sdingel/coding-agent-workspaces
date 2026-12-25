@@ -28,6 +28,10 @@ affects the spec, otherwise to step 5. Steps without anything to do are done
 immediately. If a change does not affect the spec, for example, there is nothing
 to review in steps 3 and 4.
 
+When the role changes, for example from author to reviewer, a new session takes over.
+It knows only the files, which gives it a fresh view. The AI tells you where to
+continue the dialog.
+
 ## Where things are
 
 | Path | Content |

@@ -2,6 +2,17 @@
 
 This project uses spec-driven development. These rules apply to every session.
 
+## Where things are
+
+- `spec/`: the binding description of the software. Start with `spec/README.md`.
+- `process/`: instructions for each step of the workflow.
+- `work/`: the state of the current change, so that every session can continue with
+  nothing but the files. It exists only in the branch.
+  - `status.md`: current step, approvals, open questions
+  - `implementation-notes.md`: input for the implementation that is too minor for
+    the spec
+- `ARCHITECTURE.md`: a short overview of the code, once there is any.
+
 ## Ground rules
 
 1. The human is responsible for the spec, the AI for the implementation. The AI
@@ -21,7 +32,8 @@ This project uses spec-driven development. These rules apply to every session.
    pull request that the human merges.
 6. When a branch is merged, spec and code agree, and `work/` is deleted.
 7. Everything on GitHub is in English: tickets, spec, code, comments, branch
-   names, commit messages. The dialog can be in any language.
+   names, commit messages. It is the common language if more developers join
+   later. The dialog can be in any language.
 8. What exists only in the chat is lost. `work/status.md` always states the
    current step. Every session reads it first and keeps it up to date.
 9. Every step is a dialog between the human and the AI. The exception is step 6,
@@ -57,11 +69,23 @@ files in `work/` from the template with the same name in `process/templates/`.
 
 - Every change goes through all steps. If a step has nothing to do, it is done
   immediately.
-- A new session starts whenever the role changes, also when going back to an
-  earlier step. Commit and push everything first. Start the new session yourself
-  if your tool supports it, otherwise ask the human to do so.
-- If a session is lost, a new one takes over its role, using the files in `work/`.
 - Going back to an earlier step is possible at any time.
+
+### Changing sessions
+
+A new session starts whenever the role changes, also when going back to an earlier
+step. It is a separate session that knows only the files and that the human can open
+and talk to. A subagent does not count.
+
+1. Update `work/status.md`, commit and push.
+2. Start the new session with nothing but the ticket, the branch and the step.
+   Everything else is in the files. If your tool cannot start sessions, ask the
+   human to do so.
+3. Tell the human where to find the new session. The dialog continues there, and the
+   old session is finished. The exception is step 6, where the implementer session
+   stays open until the review is completed.
+
+If a session is lost, a new one takes over its role, using the files in `work/`.
 
 ## Checks
 
