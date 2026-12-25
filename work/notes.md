@@ -92,6 +92,22 @@ everyone can still talk to the AI in their own language.
 8. What exists only in the chat is lost. `work/status.md` always states the
    current step. Every session reads it first and keeps it up to date.
 
+## Steps
+
+### Step 1: Refine the ticket
+
+1. Read the ticket and the entry document of the spec. If there is no ticket
+   yet, create one.
+2. Create the branch and `work/status.md`.
+3. Clarify goal, reason and scope with the human, but no details yet. Details
+   the human mentions anyway go into the ticket as input for step 2.
+4. If the ticket is too large, suggest how to split it. Yardstick: the human
+   can review the result in one go.
+5. Update the ticket.
+
+The step always ends with the human's explicit approval of the ticket, even if
+the AI considers the ticket clear and small enough from the start.
+
 ## Proposals, not agreed yet
 
 Reviews, to be discussed with steps 3, 4, 6 and 7:
