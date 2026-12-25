@@ -12,7 +12,7 @@ together.
 - [ ] Delete `work/implementation-notes.md`. Everything else in it has been
   transferred to the scaffold. That there are no IDs needs no explanation.
 - [ ] `AGENTS.md`, session rule: specify the change of session unambiguously.
-  Proposed, not agreed yet:
+  Recommended by the AI at the human's request:
   - A new session is a separate session that knows only the files and that the
     human can open and talk to. A subagent does not count.
   - Handover: update `work/status.md`, commit and push. Then start the new session
