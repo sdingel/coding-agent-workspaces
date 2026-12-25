@@ -44,3 +44,7 @@ everyone can still talk to the AI in their own language.
    starts with one or a few files and adds more when a need shows up. The
    process therefore only gives ideas and examples of what can be specified,
    not a list of what must be.
+7. **Rule of thumb for what to specify:** "Specify what a developer needs to
+   know to understand the project, and what the AI must not decide on its own.
+   Leave everything else to the implementation." It is accompanied by a short
+   list of ideas, e.g. data model or interfaces.
