@@ -201,10 +201,10 @@ This is not yet the approval of the spec (step 4).
      it open up new risks?
 
   Missing details are not a finding. "No findings" is a valid result.
-- One session reads the diff and the whole spec once, then goes through the questions one after
-  the other, in the given order. It briefly records the result for each
-  question, even if there are no findings, and reports all findings together
-  at the end, with duplicates merged.
+- One session reads the diff and the whole spec once, then goes through the
+  questions one after the other, in the given order. It briefly records the
+  result for each question, even if there are no findings, and reports all
+  findings together at the end, with duplicates merged.
 - The human is involved in every change, because the human is responsible for
   the spec. The AI does not loop through steps 2 and 3 on its own. (For the
   implementation, which is the AI's responsibility, this can be different.)
@@ -315,8 +315,30 @@ This is not yet the approval of the spec (step 4).
   before the workflow continues. The approval is recorded in `work/status.md`
   with the commit hash.
 
+### Step 8: Merge
+
+- The step starts after the human has approved the result in step 7.
+- If `main` has changed in the meantime, the AI merges it into the branch and
+  runs all checks again.
+  - If the changes do not affect each other, the workflow continues.
+  - If both changed the same rule or behavior, the approval may no longer be
+    valid, even if Git reports no conflict. The AI shows this to the human, and
+    both decide whether to go back to step 2 or 5.
+- The AI deletes `work/` and creates the pull request with a short summary.
+  There is no pull request before this point.
+- The AI tells the human when the pull request is ready. Only the human merges.
+
+## Hint for projects: CI
+
+CI should run the full build with all tests on every push to a branch, not only
+for pull requests, because the pull request is created only in step 8. The
+scaffold mentions this as a hint; the setup itself depends on the language.
+
 ## Proposals, not agreed yet
 
-To be discussed:
-
-- Step 8, merge.
+- Documentation: no separate documentation. The files in `process/` are written
+  for humans and the AI alike and give a short reason where a rule is not
+  obvious. `process/README.md` is the only addition: a one-page overview for
+  humans, including how to use the scaffold in a new project. It is part of
+  every project, together with `process/`.
+- Sessions: steps 7 and 8 continue in the reviewer session of step 6.
