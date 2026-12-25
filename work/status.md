@@ -1,14 +1,13 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/1
-- **Current step:** AI review of the scaffold draft, in a new session
-- **Whose turn it is:** reviewer, to check the corrections
-- **Next:** review by the human
+- **Current step:** review of the scaffold draft by the human
+- **Next:** step 8, merge
 
 This ticket defines the workflow, so it could not follow it from the start. The
 change consists only of documents, so steps 3 and 6 are combined into one review.
 
-## How this review works
+## How the AI review worked
 
 - **Subject:** `AGENTS.md`, `CLAUDE.md`, `spec/` and `process/`. The scaffold must
   be neutral in content and as simple as possible.
@@ -30,7 +29,7 @@ change consists only of documents, so steps 3 and 6 are combined into one review
 
 | What | Commit |
 | --- | --- |
-| Draft reviewed by the AI | - |
+| Draft reviewed by the AI | 2517d2a |
 | Draft approved by the human | - |
 
 ## Open questions
