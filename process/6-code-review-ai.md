@@ -18,7 +18,8 @@ human to pass it on. The command for the checks is in `AGENTS.md`.
 **Read first:** the diff against `main`, the spec, the related code, found with the
 help of `ARCHITECTURE.md`, and `work/code-review.md`, if it exists. The subject of
 the review is the diff; the rest is context. After a later correction, only what
-has changed since the last review is reviewed. If you notice problems in unchanged parts, mention them to the human.
+has changed since the last review is reviewed. If you notice problems in unchanged
+parts, mention them to the human.
 
 Go through the questions one after the other, in this order. Record the result for
 each one briefly in `work/code-review.md`, even if there are no findings.

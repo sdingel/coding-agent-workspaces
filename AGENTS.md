@@ -36,9 +36,10 @@ This project uses spec-driven development. These rules apply to every session.
 First check whether the ticket already has a branch, and switch to it.
 
 - **There is a branch with `work/`:** `work/status.md` states the current step.
-- **There is a branch without `work/`, and it is not merged yet:** the change is
-  in step 8.
-- **There is no branch:** a new change starts with step 1.
+- **There is a branch without `work/`, but with commits that are not on `main`:**
+  the change is in step 8.
+- **There is no branch, or it has no commits of its own yet:** a new change starts
+  with step 1.
 
 Read the instructions for the current step before you begin, and only those. Create
 files in `work/` from the template with the same name in `process/templates/`.

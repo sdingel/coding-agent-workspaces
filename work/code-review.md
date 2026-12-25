@@ -93,6 +93,8 @@ already in the notes themselves.
   branch without `work/`, but with commits that are not on `main`: the change is in
   step 8", and "There is no branch, or it has no commits of its own yet: a new
   change starts with step 1".
+- **Implementer:** Right, fixed as suggested. Step 1 now also allows for an existing
+  branch. The line in step 6 is rewrapped.
 
 ### 4. Step 6 does not say who does what in which session (closed)
 
