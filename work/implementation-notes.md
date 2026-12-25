@@ -233,6 +233,15 @@ To be discussed:
   sensitive spots in the pull request complete?
   The review does not question decisions that could equally well go either
   way, and it does not read the implementation notes (see step 5).
+  Handling of findings: a dialog between the implementer session and the
+  reviewer session. Both stay the same across all rounds.
+  - The dialog takes place in `work/code-review.md`, so it works with any tool,
+    survives the sessions, and the human can read along. The reviewer adds
+    findings, the implementer fixes them or objects with a reason, and the
+    reviewer checks the fix or responds to the objection.
+  - Only the reviewer closes a finding. If an objection is convincing but the
+    reason is not visible in the code, it is added as a code comment.
+  - If they do not agree on a finding after two exchanges, the human decides.
 - Human review (7): try out the result; read the code in sensitive areas
   (security, changes to stored data, money; adjustable per project); spot
   checks elsewhere. The AI lists sensitive spots and anything it was unsure
