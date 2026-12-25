@@ -136,13 +136,7 @@ This is not yet the approval of the spec (step 4).
   the dialog. This gives a fresh view and shows whether the process works.
 - It is fine if the review questions decisions whose reason is not written
   down. If this becomes too annoying in practice, we will reconsider it.
-- Review criteria: still under discussion, see the proposals below.
-
-## Proposals, not agreed yet
-
-Reviews, to be discussed with steps 3, 4, 6 and 7:
-
-- AI spec review (3), guiding questions:
+- Guiding questions, may be extended later:
   1. **Is it the right solution?** Does it achieve the goal of the ticket and
      fit the goals of the project? Is there a simpler way?
   2. **Is it understandable?** Is it clear from the files alone what is meant
@@ -157,6 +151,14 @@ Reviews, to be discussed with steps 3, 4, 6 and 7:
      it open up new risks?
 
   Missing details are not a finding. "No findings" is a valid result.
+
+## Proposals, not agreed yet
+
+Reviews, to be discussed with steps 3, 4, 6 and 7:
+
+- AI spec review (3), procedure: one session reads everything once, then goes
+  through the guiding questions one after the other, in the given order, and
+  reports all findings together at the end.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
