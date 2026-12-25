@@ -1,6 +1,6 @@
 # Code review
 
-Reviewed commit: 2517d2a (earlier rounds: 65a417c, af872ba)
+Reviewed commit: 9ff02e6 (earlier rounds: 65a417c, af872ba, 2517d2a)
 
 Subject: the scaffold draft, as described in `work/status.md`. All findings except
 the note in finding 1 were written down before reading
@@ -30,6 +30,10 @@ the note in finding 1 were written down before reading
 **Comparison with the implementation notes:** no contradictions. The findings are
 gaps in the agreed decisions or in how the draft expresses them. Finding 9 is
 already in the notes themselves.
+
+**Changes from the human's review** (`git diff 3c33c9f..9ff02e6`): all four entries in
+`work/spec-change-requests.md` are implemented as described. The new sections fit
+the rest of the scaffold, except for finding 11.
 
 ## Findings
 
@@ -205,3 +209,24 @@ already in the notes themselves.
     Suggestion: record a date instead of a commit, and mention it in step 1.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
 - **Reviewer:** Fix checked. Closed.
+
+### 11. The reviewer in step 6 does not learn its role or how to reach the implementer (open)
+
+`AGENTS.md`, "Changing sessions", item 2; `process/6-code-review-ai.md`, medium
+severity
+
+- **Reviewer:** The new session is started "with nothing but the ticket, the branch
+  and the step", because everything else is in the files. In step 6 this is not
+  enough:
+  - Two roles share the step, so the step does not say which one the new session
+    has. It can only guess from "Whose turn it is", which describes the turn, not
+    the role.
+  - The reviewer is to notify the implementer session, but nothing in the files
+    says which session that is. In this review it worked only because the
+    implementer's session ID was in the start message, which the new rule no longer
+    allows.
+
+  Suggestion: start the new session with the ticket, the branch, the step and the
+  role. In step 6, the implementer also records in `work/status.md` how its session
+  can be reached, if the tool supports messages between sessions. The reviewer does
+  the same, so that a replacement for a lost session can find the other one.
