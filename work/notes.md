@@ -110,6 +110,24 @@ the AI considers the ticket clear and small enough from the start.
 
 ## Proposals, not agreed yet
 
+Step 2: Update the spec
+
+1. Read the ticket, the affected spec files, and as much code as needed to
+   judge feasibility.
+2. Determine what has to change in the spec. Suggest a new file if a topic is
+   missing according to the rule of thumb.
+3. Clarify open questions with the human, one at a time, each with a
+   recommendation. Ask only what the human should decide.
+4. Write the spec changes.
+5. Save all other information from the ticket and the dialog that matters for
+   the implementation in `work/implementation-notes.md`. Nothing is dropped
+   silently. If in doubt, suggest where it belongs.
+6. Summarize the spec changes and the implementation notes. If the spec does
+   not change, say so and give the reason in one sentence.
+
+The step ends with the human's agreement that everything has been discussed.
+This is not yet the approval of the spec (step 4).
+
 Reviews, to be discussed with steps 3, 4, 6 and 7:
 
 - AI spec review (3): clear, consistent and as simple as possible? Fits the
