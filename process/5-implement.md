@@ -13,7 +13,8 @@ and `ARCHITECTURE.md`, if they exist. The ticket is not needed.
    the style of the existing code.
 4. **Update `ARCHITECTURE.md`**, or create it with the first code. It explains on
    one or two pages what is implemented where. It only describes and is not
-   binding. If the command for the automated checks changes, update it in `AGENTS.md`.
+   binding. If the command for the automated checks changes, update it in
+   `AGENTS.md` with the human's approval.
 5. **Clean up the notes.** Check that every implementation note has been
    implemented, then delete `work/implementation-notes.md`. The code must be
    understandable without it: explain decisions that go against common

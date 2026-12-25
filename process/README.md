@@ -56,5 +56,6 @@ Templates with example entries are in [`templates/`](templates).
 3. Create the first ticket and start a session with the AI. The first change
    usually fills in `spec/README.md`.
 4. Once there is code, add automated checks (build, tests, linter, formatter)
-   that run with a single command, and enter it in `AGENTS.md`. Set up CI to run the full build with all tests
-   on every push to a branch, because the pull request is created only in step 8.
+   that run with a single command, and enter it in `AGENTS.md`. Set up CI to run
+   the full build with all tests on every push to a branch, because the pull
+   request is created only in step 8.
