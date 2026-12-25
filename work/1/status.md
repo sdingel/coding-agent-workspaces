@@ -13,4 +13,4 @@ None yet.
 
 ## Open questions
 
-- How is a single requirement structured?
+- Which parts of the spec get an ID, and how fine-grained are the IDs?
