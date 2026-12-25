@@ -1,6 +1,6 @@
 # Code review
 
-Reviewed commit: 9ff02e6 (earlier rounds: 65a417c, af872ba, 2517d2a)
+Reviewed commit: 39fa57c (earlier rounds: 65a417c, af872ba, 2517d2a, 9ff02e6)
 
 Subject: the scaffold draft, as described in `work/status.md`. All findings except
 the note in finding 1 were written down before reading
@@ -210,7 +210,7 @@ the rest of the scaffold, except for finding 11.
 - **Implementer:** Agreed as suggested. Approved by the human and fixed.
 - **Reviewer:** Fix checked. Closed.
 
-### 11. The reviewer in step 6 does not learn its role or how to reach the implementer (open)
+### 11. The reviewer in step 6 does not learn its role or how to reach the implementer (closed)
 
 `AGENTS.md`, "Changing sessions", item 2; `process/6-code-review-ai.md`, medium
 severity
@@ -232,3 +232,4 @@ severity
   the same, so that a replacement for a lost session can find the other one.
 - **Implementer:** Right, fixed as suggested. The template for `status.md` has two
   new lines for the sessions.
+- **Reviewer:** Fix checked. Closed.
