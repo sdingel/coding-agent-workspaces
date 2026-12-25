@@ -63,15 +63,45 @@ everyone can still talk to the AI in their own language.
    ground rules, which include the sequence of steps. Once it knows which step
    is next, it reads the details for that step only.
 
+3. **One `work/` directory without subdirectories.** It exists only in the
+   branch and always contains a `status.md`. If a branch covers several
+   tickets, a leading ticket determines the branch name, and all tickets share
+   the same `work/`.
+4. **The ticket is input for step 2, not for the implementation.** Step 2
+   turns it into spec changes and implementation notes. The notes hold what is
+   too minor for the spec, e.g. "Button X is red". The implementation normally
+   does not read the ticket again.
+
+## Ground rules for `AGENTS.md`
+
+1. The human is responsible for the spec, the AI for the implementation.
+2. The spec is binding. It changes only with the human's approval, and always
+   before the code. `AGENTS.md`, `process/` and `guidelines/` also change only
+   with the human's approval.
+3. The spec leaves gaps on purpose. The AI decides such details itself and
+   records them only in the code.
+4. The AI asks first if a change is expensive or hard to reverse, or if it
+   changes existing behavior that neither the spec nor the implementation
+   notes ask to change.
+5. Every change starts with a ticket and is made on its own branch, named
+   after the ticket number and a few keywords. Every commit message contains
+   the ticket number. The change reaches `main` only through a pull request
+   that the human merges.
+6. When a branch is merged, spec and code agree, and `work/` is deleted.
+7. Everything on GitHub is in English. The dialog can be in any language.
+8. What exists only in the chat is lost. `work/status.md` always states the
+   current step. Every session reads it first and keeps it up to date.
+
 ## Proposals, not agreed yet
 
 Reviews, to be discussed with steps 3, 4, 6 and 7:
 
 - AI spec review (3): clear, consistent and as simple as possible? Fits the
   ticket and the project goals? Too detailed? Important decision missing?
-  Missing details are not a finding.
+  Missing details are not a finding. Is everything from the ticket covered by
+  the spec or the notes? This also matters if the spec did not change.
 - Human spec review (4): every change to the spec.
-- AI code review (6): fulfills ticket and spec, essentials tested? Secure?
+- AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
   sensitive spots in the pull request complete?
 - Human review (7): try out the result; read the code in sensitive areas

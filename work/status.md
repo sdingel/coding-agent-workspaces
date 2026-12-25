@@ -14,11 +14,9 @@ None yet.
 
 ## Open questions
 
-To be settled one at a time before the scaffold is drafted:
-
-1. Ground rules that the AI always reads
-2. The steps of the workflow, one after the other (1 to 8). This includes the
-   review criteria and which files `work/<ticket>/` really needs.
+To be settled one at a time before the scaffold is drafted: the steps of the
+workflow, one after the other (1 to 8). This includes the review criteria and
+which files `work/` really needs. Next: step 1, refine the ticket.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.
