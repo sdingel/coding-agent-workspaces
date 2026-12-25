@@ -212,15 +212,27 @@ This is not yet the approval of the spec (step 4).
   but may even be better than the rules in the spec.
 - If the human agrees, or both have worked out a change together, the change is
   saved in `work/spec-change-requests.md` and the workflow goes back to step 2.
-  The file can hold several changes.
+  The file can hold several changes. Code written so far stays committed, and
+  `work/status.md` states how far the implementation is.
+- `work/implementation-notes.md` is deleted at the end of this step. Before
+  that, the AI checks that every note has been implemented. The code review
+  then works without bias. If the code only made sense with the notes, later
+  reviews for other tickets would stumble over it.
+  - Decisions that could equally well go either way are simply implemented. The
+    review does not question them.
+  - Decisions that go against common expectations and are not in the spec are
+    explained at least in a code comment that the reviewer can read. They do
+    not have to go into the spec, because the spec is kept short on purpose.
 
 ## Proposals, not agreed yet
 
 To be discussed:
 
-- AI code review (6): fulfills spec and notes, essentials tested? Secure?
+- AI code review (6): fulfills the spec, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
   sensitive spots in the pull request complete?
+  The review does not question decisions that could equally well go either
+  way, and it does not read the implementation notes (see step 5).
 - Human review (7): try out the result; read the code in sensitive areas
   (security, changes to stored data, money; adjustable per project); spot
   checks elsewhere. The AI lists sensitive spots and anything it was unsure
