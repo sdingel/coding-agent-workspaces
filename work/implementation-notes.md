@@ -101,6 +101,15 @@ everyone can still talk to the AI in their own language.
 7. **`work/spec-change-requests.md` contains only changes to make.** Each entry
    is marked as open or done, so that no change is made twice.
 
+8. **The subject of the AI reviews (steps 3 and 6) is the diff.** The rest is
+   context.
+   - Spec review: the whole spec is read, because contradictions show up only in
+     context and the spec is short.
+   - Code review: the diff, the spec, and the related code, found with the help
+     of `ARCHITECTURE.md`. Not the whole code.
+   - Problems in unchanged parts are not findings of this review. The AI
+     mentions them to the human, who can create a ticket for them.
+
 ## Ground rules for `AGENTS.md`
 
 1. The human is responsible for the spec, the AI for the implementation. The
@@ -192,7 +201,7 @@ This is not yet the approval of the spec (step 4).
      it open up new risks?
 
   Missing details are not a finding. "No findings" is a valid result.
-- One session reads everything once, then goes through the questions one after
+- One session reads the diff and the whole spec once, then goes through the questions one after
   the other, in the given order. It briefly records the result for each
   question, even if there are no findings, and reports all findings together
   at the end, with duplicates merged.
@@ -310,12 +319,4 @@ This is not yet the approval of the spec (step 4).
 
 To be discussed:
 
-- What the AI reviews read (3 and 6): the subject of the review is the diff.
-  The rest is context.
-  - Spec review: the whole spec is read, because contradictions show up only in
-    context and the spec is short.
-  - Code review: the diff, the spec, and the related code, found with the help
-    of `ARCHITECTURE.md`. Not the whole code.
-  - Problems in unchanged parts are not findings of this review. The AI
-    mentions them to the human, who can create a ticket for them.
 - Step 8, merge.
