@@ -16,8 +16,9 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted:
 
-1. What do the AI reviews check, and what does the human always review?
-2. Which files does `work/<ticket>/` really need?
+1. Ground rules that the AI always reads
+2. The steps of the workflow, one after the other (1 to 8). This includes the
+   review criteria and which files `work/<ticket>/` really needs.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.

@@ -59,3 +59,22 @@ everyone can still talk to the AI in their own language.
    Example: for "Button X should be red", check whether the spec says anything
    about button colors. If so, it probably has to change. If not, there is
    nothing to update.
+2. **Ground rules first, step details on demand.** The AI always reads a few
+   ground rules, which include the sequence of steps. Once it knows which step
+   is next, it reads the details for that step only.
+
+## Proposals, not agreed yet
+
+Reviews, to be discussed with steps 3, 4, 6 and 7:
+
+- AI spec review (3): clear, consistent and as simple as possible? Fits the
+  ticket and the project goals? Too detailed? Important decision missing?
+  Missing details are not a finding.
+- Human spec review (4): every change to the spec.
+- AI code review (6): fulfills ticket and spec, essentials tested? Secure?
+  Simple, no duplicates? Behavior changes nobody asked for? Is the list of
+  sensitive spots in the pull request complete?
+- Human review (7): try out the result; read the code in sensitive areas
+  (security, changes to stored data, money; adjustable per project); spot
+  checks elsewhere. The AI lists sensitive spots and anything it was unsure
+  about in the pull request.
