@@ -91,6 +91,7 @@ everyone can still talk to the AI in their own language.
 7. Everything on GitHub is in English. The dialog can be in any language.
 8. What exists only in the chat is lost. `work/status.md` always states the
    current step. Every session reads it first and keeps it up to date.
+9. Every step is a dialog between the human and the AI.
 
 ## Steps
 
@@ -171,11 +172,26 @@ This is not yet the approval of the spec (step 4).
   the human to do so.
 - Whether the code review (step 6) works the same way is decided there.
 
+### Step 4: Spec review by the human
+
+- Before the step starts, everything is committed and pushed to the branch.
+- The human reads the whole diff in a tool of their choice (GitHub, IDE). They
+  also check that nothing else has changed, such as the implementation or
+  parts of the spec that were meant to stay the same.
+- This step is a dialog as well. Findings are discussed directly with the AI
+  rather than written as comments on GitHub.
+- The result is either the approval or a list of findings. The list is saved in
+  `work/spec-review-findings.md` and goes back to step 2, as in step 3.
+- The approval is recorded in `work/status.md` with the commit hash. If the
+  spec changes after that, the human only has to review the difference.
+
 ## Proposals, not agreed yet
 
-Reviews, to be discussed with steps 4, 6 and 7:
+To be discussed:
 
-- Human spec review (4): every change to the spec.
+- Sessions: a new session starts whenever the role changes. Steps 1 and 2 share
+  a session (author), and so do steps 3 and 4 (reviewer). Steps 5 to 8 are
+  decided when we discuss them.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
   sensitive spots in the pull request complete?

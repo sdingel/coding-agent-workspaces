@@ -16,8 +16,8 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted: the steps of the
 workflow, one after the other (1 to 8). This includes the review criteria and
-which files `work/` really needs. Steps 1 to 3 are settled. Next: step 4, spec
-review by the human.
+which files `work/` really needs. Steps 1 to 4 are settled. Next: when does
+a new session start? Then step 5, implement.
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.
