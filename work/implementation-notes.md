@@ -98,6 +98,10 @@ everyone can still talk to the AI in their own language.
    existing code. If the human wants to prescribe something, it goes into the
    spec as a technical decision, following the rule of thumb.
 
+7. **`work/spec-change-requests.md` stays until the merge.** Each entry is
+   marked as open, done or declined, so that no change is made twice and
+   declined ones are not raised again.
+
 ## Ground rules for `AGENTS.md`
 
 1. The human is responsible for the spec, the AI for the implementation. The
@@ -152,6 +156,10 @@ and concerns. It drafts a complete proposal only if the human asks for one.
 
 - As a basis, the AI reads the ticket, the affected spec files, and as much
   code as needed to judge feasibility.
+- When coming back from a later step, the AI also reads
+  `work/spec-change-requests.md` and works through the open entries. If
+  `work/implementation-notes.md` already exists, the AI only adds to it and
+  checks whether the existing notes still fit the changed spec.
 - If a topic is missing in the spec according to the rule of thumb, the AI
   suggests a new file.
 - The results go into the spec. All other information from the ticket and the
@@ -282,13 +290,22 @@ This is not yet the approval of the spec (step 4).
 - The human tries out the result and reads the parts of the code they consider
   critical. They alone decide what to check. There is no fixed list.
 - The AI can give hints, such as "the core of the new algorithm is in file X".
-- The step is a dialog, like all others.
+- The step is a dialog, like all others. The AI writes down the findings:
+  - If a finding affects the spec, it goes into `work/spec-change-requests.md`,
+    and the workflow goes back to step 2.
+  - Otherwise it goes into `work/implementation-notes.md`, and the workflow
+    goes back to step 5.
+  - If there are both, the workflow goes back to step 2. The implementation
+    notes stay in place until step 5 implements them.
+- After a correction, step 6 reviews only what has changed since the last
+  review. `work/status.md` states the commit that was reviewed. Then step 7
+  follows again.
+- If there are no findings, the human must explicitly approve the result
+  before the workflow continues. The approval is recorded in `work/status.md`
+  with the commit hash.
 
 ## Proposals, not agreed yet
 
 To be discussed:
 
-- Way back from step 7: if a finding affects the spec, go back to step 2 with
-  `work/spec-change-requests.md`. Otherwise save it in
-  `work/implementation-notes.md` and go back to step 5. Then step 6 reviews the
-  correction, and step 7 follows again.
+- Step 8, merge.
