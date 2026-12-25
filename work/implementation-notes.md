@@ -97,6 +97,11 @@ everyone can still talk to the AI in their own language.
 8. What exists only in the chat is lost. `work/status.md` always states the
    current step. Every session reads it first and keeps it up to date.
 9. Every step is a dialog between the human and the AI.
+10. The Git diff against `main` shows what has changed in the branch. The human
+    and the AI can and should check it at any time. In particular, it tells the
+    implementation what is new in the spec. Compare with the point where the
+    branch started (`git diff origin/main...HEAD`), so that later changes on
+    `main` do not show up.
 
 ## Steps
 
@@ -166,7 +171,7 @@ This is not yet the approval of the spec (step 4).
   implementation, which is the AI's responsibility, this can be different.)
 - The review session discusses all findings with the human. For each finding,
   the human says how to fix it or to leave it as is.
-- The result is saved in `work/spec-review-findings.md`: the list of changes to
+- The result is saved in `work/spec-change-requests.md`: the list of changes to
   make, and the findings that were left as is, so that the next review does not
   raise them again.
 - If there is anything to change, the workflow goes back to step 2 in a new
@@ -186,9 +191,28 @@ This is not yet the approval of the spec (step 4).
 - This step is a dialog as well. Findings are discussed directly with the AI
   rather than written as comments on GitHub.
 - The result is either the approval or a list of findings. The list is saved in
-  `work/spec-review-findings.md` and goes back to step 2, as in step 3.
+  `work/spec-change-requests.md` and goes back to step 2, as in step 3.
 - The approval is recorded in `work/status.md` with the commit hash. If the
   spec changes after that, the human only has to review the difference.
+
+### Step 5: Implement
+
+- A new session starts. It reads the spec, the diff of the spec against `main`,
+  and `work/implementation-notes.md`.
+- The AI always starts by roughly outlining what it is going to do. The human
+  can correct the plan, but does not have to ("OK, do it that way").
+- The AI also asks about implementation details that are not important enough
+  for the spec, but important enough for a question. Example: "I will use green
+  for standard buttons, blue for special cases and red for cancel. OK?" The
+  answers are saved in `work/implementation-notes.md`.
+- The AI then writes code and tests and updates `ARCHITECTURE.md`.
+- The AI tells the human if the spec does not work out. It also does so if the
+  spec would work, but the implementation suggests a better one. Example: a
+  library has its own set of rules that would be awkward to adapt to the spec,
+  but may even be better than the rules in the spec.
+- If the human agrees, or both have worked out a change together, the change is
+  saved in `work/spec-change-requests.md` and the workflow goes back to step 2.
+  The file can hold several changes.
 
 ## Proposals, not agreed yet
 
