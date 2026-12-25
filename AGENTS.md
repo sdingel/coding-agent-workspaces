@@ -78,9 +78,9 @@ step. It is a separate session that knows only the files and that the human can 
 and talk to. A subagent does not count.
 
 1. Update `work/status.md`, commit and push.
-2. Start the new session with nothing but the ticket, the branch and the step.
-   Everything else is in the files. If your tool cannot start sessions, ask the
-   human to do so.
+2. Start the new session with nothing but the ticket, the branch, the step and the
+   role. Everything else is in the files. If your tool cannot start sessions, ask
+   the human to do so.
 3. Tell the human where to find the new session. The dialog continues there, and the
    old session is finished. The exception is step 6, where the implementer session
    stays open until the review is completed.

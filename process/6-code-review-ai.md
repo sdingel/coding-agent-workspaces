@@ -10,8 +10,9 @@ correction on its own. The human can read along at any time.
 3. After corrections, the checks run again.
 
 `work/status.md` always states whose turn it is. Commit and push before handing
-over, and notify the other session if your tool supports it. Otherwise ask the
-human to pass it on. The command for the checks is in `AGENTS.md`.
+over, and notify the other session if your tool supports it. For this, both sessions
+record in `work/status.md` how they can be reached. Otherwise ask the human to pass
+it on. The command for the checks is in `AGENTS.md`.
 
 ## Review
 

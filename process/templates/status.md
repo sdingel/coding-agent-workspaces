@@ -3,6 +3,8 @@
 - **Ticket:** (link)
 - **Current step:** 1. Refine the ticket
 - **Whose turn it is (step 6):** -
+- **Implementer session (step 6):** -
+- **Reviewer session (step 6):** -
 - **Reason, if coming back from a later step:** -
 
 ## Approvals and reviews

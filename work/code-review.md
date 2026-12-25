@@ -230,3 +230,5 @@ severity
   role. In step 6, the implementer also records in `work/status.md` how its session
   can be reached, if the tool supports messages between sessions. The reviewer does
   the same, so that a replacement for a lost session can find the other one.
+- **Implementer:** Right, fixed as suggested. The template for `status.md` has two
+  new lines for the sessions.
