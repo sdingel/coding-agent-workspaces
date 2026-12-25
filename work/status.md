@@ -1,8 +1,7 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/1
-- **Current step:** approval of the scaffold draft by the human
-- **Next:** step 8, merge
+- **Current step:** 8. Merge
 
 This ticket defines the workflow, so it could not follow it from the start. The
 change consists only of documents, so steps 3 and 6 are combined into one review.
@@ -30,7 +29,7 @@ change consists only of documents, so steps 3 and 6 are combined into one review
 | What | Commit |
 | --- | --- |
 | Draft reviewed by the AI | 39fa57c |
-| Draft approved by the human | - |
+| Draft approved by the human | fbb95c5 |
 
 ## Open questions
 
