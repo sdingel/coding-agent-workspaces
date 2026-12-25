@@ -151,14 +151,16 @@ This is not yet the approval of the spec (step 4).
      it open up new risks?
 
   Missing details are not a finding. "No findings" is a valid result.
+- One session reads everything once, then goes through the questions one after
+  the other, in the given order. It briefly records the result for each
+  question, even if there are no findings, and reports all findings together
+  at the end, with duplicates merged.
+- Whether the code review (step 6) works the same way is decided there.
 
 ## Proposals, not agreed yet
 
-Reviews, to be discussed with steps 3, 4, 6 and 7:
+Reviews, to be discussed with steps 4, 6 and 7:
 
-- AI spec review (3), procedure: one session reads everything once, then goes
-  through the guiding questions one after the other, in the given order, and
-  reports all findings together at the end.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
