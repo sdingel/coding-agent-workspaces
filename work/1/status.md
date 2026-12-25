@@ -13,4 +13,4 @@ None yet.
 
 ## Open questions
 
-- Which parts of the spec get an ID, and how fine-grained are the IDs?
+- Which parts of the spec are prose, and which are formal (e.g. OpenAPI or a schema)?
