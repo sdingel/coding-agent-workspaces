@@ -26,3 +26,13 @@ everyone can still talk to the AI in their own language.
      with a spec ID.
    - The code review checks instead whether everything essential in the spec is
      tested, and whether tests changed without the spec requiring it.
+3. **Prose by default, other forms welcome.** Formulas, tables or pseudocode
+   are allowed and encouraged wherever they express something more simply than
+   prose. There is no fixed rule about which parts are formal.
+4. **Compact and abstract.** The spec explains the most important goals, ideas
+   and requirements as compactly as possible. Where needed, it also sets
+   important implementation decisions (e.g. programming language, database).
+   It deliberately leaves gaps: the implementation determines the details, and
+   the spec abstracts from them. A developer or the AI should understand the
+   concept from the spec and find the details in the code. The whole spec
+   should be much shorter than the code.

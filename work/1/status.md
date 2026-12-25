@@ -13,4 +13,4 @@ None yet.
 
 ## Open questions
 
-- Which parts of the spec are prose, and which are formal (e.g. OpenAPI or a schema)?
+- How is `spec/` divided into files and directories?
