@@ -11,3 +11,13 @@ together.
   more developers join later. Agreed.
 - [ ] Delete `work/implementation-notes.md`. Everything else in it has been
   transferred to the scaffold. That there are no IDs needs no explanation.
+- [ ] `AGENTS.md`, session rule: specify the change of session unambiguously.
+  Proposed, not agreed yet:
+  - A new session is a separate session that knows only the files and that the
+    human can open and talk to. A subagent does not count.
+  - Handover: update `work/status.md`, commit and push. Then start the new session
+    with nothing but the ticket, the branch and the step. Everything else is in the
+    files. If the tool cannot start sessions, ask the human to do so.
+  - The dialog with the human continues in the new session. The old one tells the
+    human where to find it, and is finished. The exception is step 6, where the
+    implementer session stays open until the review is completed.
