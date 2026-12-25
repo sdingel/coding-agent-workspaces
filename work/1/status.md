@@ -13,4 +13,4 @@ None yet.
 
 ## Open questions
 
-- How is `spec/` divided into files and directories?
+- When should a topic get its own spec file? (proposal under discussion)

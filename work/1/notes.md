@@ -36,3 +36,11 @@ everyone can still talk to the AI in their own language.
    the spec abstracts from them. A developer or the AI should understand the
    concept from the spec and find the details in the code. The whole spec
    should be much shorter than the code.
+5. **Several files, one entry document, no subdirectories.** The spec is split
+   into files directly in `spec/`. One document is the entry point.
+   Subdirectories are not planned for now, since many would hold only one file.
+6. **Each project decides what it specifies.** For example, the data model may
+   be specified, left to the implementation, or not exist at all. A project
+   starts with one or a few files and adds more when a need shows up. The
+   process therefore only gives ideas and examples of what can be specified,
+   not a list of what must be.
