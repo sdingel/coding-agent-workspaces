@@ -24,7 +24,8 @@ This project uses spec-driven development. These rules apply to every session.
    names, commit messages. The dialog can be in any language.
 8. What exists only in the chat is lost. `work/status.md` always states the
    current step. Every session reads it first and keeps it up to date.
-9. Every step is a dialog between the human and the AI.
+9. Every step is a dialog between the human and the AI. The exception is step 6,
+   where two AI sessions discuss the code. The human can join in at any time.
 10. The Git diff against `main` shows what has changed in the branch. The human
     and the AI can and should check it at any time. Use
     `git diff origin/main...HEAD`, so that later changes on `main` do not show
@@ -32,9 +33,15 @@ This project uses spec-driven development. These rules apply to every session.
 
 ## Workflow
 
-Find the current step in `work/status.md`. If there is no `work/` directory, a
-new change starts with step 1. Read the instructions for the current step before
-you begin, and only those.
+First check whether the ticket already has a branch, and switch to it.
+
+- **There is a branch with `work/`:** `work/status.md` states the current step.
+- **There is a branch without `work/`, and it is not merged yet:** the change is
+  in step 8.
+- **There is no branch:** a new change starts with step 1.
+
+Read the instructions for the current step before you begin, and only those. Create
+files in `work/` from the template with the same name in `process/templates/`.
 
 | Step | Role | Instructions |
 | --- | --- | --- |
@@ -43,7 +50,7 @@ you begin, and only those.
 | 3. Spec review by the AI | reviewer | `process/3-spec-review-ai.md` |
 | 4. Spec review by the human | reviewer | `process/4-spec-review-human.md` |
 | 5. Implement | implementer | `process/5-implement.md` |
-| 6. Checks and code review by the AI | reviewer | `process/6-code-review-ai.md` |
+| 6. Checks and code review by the AI | implementer and reviewer | `process/6-code-review-ai.md` |
 | 7. Review and test by the human | reviewer | `process/7-review-human.md` |
 | 8. Merge | reviewer | `process/8-merge.md` |
 
@@ -52,4 +59,9 @@ you begin, and only those.
 - A new session starts whenever the role changes, also when going back to an
   earlier step. Commit and push everything first. Start the new session yourself
   if your tool supports it, otherwise ask the human to do so.
+- If a session is lost, a new one takes over its role, using the files in `work/`.
 - Going back to an earlier step is possible at any time.
+
+## Checks
+
+Command that runs all automated checks: none yet.

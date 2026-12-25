@@ -6,12 +6,13 @@ dialog that led to them. If something is unclear to you, it is unclear in the sp
 **Read first:** the ticket, the diff of the spec against `main`, the whole spec,
 `process/writing-specs.md` and `work/implementation-notes.md`. The subject of the
 review is the diff; the rest is context. If you notice problems in unchanged
-parts, mention them to the human, who can create a ticket for them.
+parts, mention them to the human, who can create a ticket for them. A repeated
+review covers the whole diff again.
 
 ## Questions
 
 Go through the questions one after the other, in this order. Record the result
-for each one briefly, even if there are no findings.
+for each one briefly in `work/status.md`, even if there are no findings.
 
 1. **Is it the right solution?** Does it achieve the goal of the ticket and fit
    the goals of the project? Is there a simpler way?
@@ -21,8 +22,9 @@ for each one briefly, even if there are no findings.
    terms for the same thing? Are there side effects on existing features or
    stored data?
 4. **Is everything in the right place?** Is everything from the ticket covered by
-   the spec or the implementation notes? Is an important decision missing in the
-   spec, or is it too detailed?
+   the spec or the implementation notes? If step 5 has already been completed
+   once, details may also be covered by the code, because implemented notes are
+   deleted. Is an important decision missing in the spec, or is it too detailed?
 5. **Is it secure?** Does it comply with the security requirements, and does it
    open up new risks?
 
@@ -43,7 +45,8 @@ human, who decides about every one, because the human is responsible for the spe
 Save all changes to make, including the explanations, in
 `work/spec-change-requests.md`. Do not change the spec in this step.
 
-**Done when** the human has decided about every finding.
+**Done when** the human has decided about every finding. Record the reviewed commit
+in `work/status.md`.
 
 **Next:** if there is anything to change, back to step 2 in a new session, followed
 by another review. Otherwise step 4, in the same session.

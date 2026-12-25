@@ -2,6 +2,7 @@
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/1
 - **Current step:** AI review of the scaffold draft, in a new session
+- **Whose turn it is:** reviewer, to check the corrections
 - **Next:** review by the human
 
 This ticket defines the workflow, so it could not follow it from the start. The

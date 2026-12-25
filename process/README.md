@@ -10,7 +10,7 @@ spec is short. It explains the goals, ideas and decisions that matter, and leave
 the details to the code. Reading it should be enough to understand the concept;
 the details are in the code.
 
-Every change goes through the same steps, always in dialog with the AI:
+Every change goes through the same steps, in dialog with the AI:
 
 | Step | What happens | Ends with |
 | --- | --- | --- |
@@ -56,5 +56,5 @@ Templates with example entries are in [`templates/`](templates).
 3. Create the first ticket and start a session with the AI. The first change
    usually fills in `spec/README.md`.
 4. Once there is code, add automated checks (build, tests, linter, formatter)
-   that run with a single command. Set up CI to run the full build with all tests
+   that run with a single command, and enter it in `AGENTS.md`. Set up CI to run the full build with all tests
    on every push to a branch, because the pull request is created only in step 8.

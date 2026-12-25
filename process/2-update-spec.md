@@ -30,5 +30,6 @@ say so and give the reason in one sentence.
 **Done when** the human agrees that everything has been discussed. This is not yet
 the approval of the spec.
 
-**Next:** step 3, in a new session. If the spec has not changed, steps 3 and 4 are
-done immediately, and step 5 follows in a new session.
+**Next:** step 3, in a new session. If the spec is the same as on `main` or as last
+approved by the human, steps 3 and 4 are done immediately, and step 5 follows in a
+new session.

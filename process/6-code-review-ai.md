@@ -9,10 +9,14 @@ correction on its own. The human can read along at any time.
    findings. Both sessions stay the same across all rounds.
 3. After corrections, the checks run again.
 
+`work/status.md` always states whose turn it is. Commit and push before handing
+over, and notify the other session if your tool supports it. Otherwise ask the
+human to pass it on. The command for the checks is in `AGENTS.md`.
+
 ## Review
 
-**Read first:** the diff against `main`, the spec, and the related code, found with
-the help of `ARCHITECTURE.md`. The subject of the review is the diff; the rest is
+**Read first:** the diff against `main`, the spec, the related code, found with the
+help of `ARCHITECTURE.md`, and `work/code-review.md`, if it exists. The subject of the review is the diff; the rest is
 context. After a later correction, only what has changed since the last review is
 reviewed. If you notice problems in unchanged parts, mention them to the human.
 
@@ -27,6 +31,11 @@ each one briefly in `work/code-review.md`, even if there are no findings.
    style of the existing code?
 4. **Is it understandable without prior knowledge?** Are unusual decisions
    explained in comments? Does `ARCHITECTURE.md` still match?
+
+The implementation notes have been deleted on purpose, so that the review is
+unbiased. Do not look them up in the Git history. A change without a reason in the
+spec may come from them. If it looks unintended, ask the implementer instead of
+assuming an error.
 
 Decisions that could equally well go either way are not a finding. "No findings"
 is a valid result.

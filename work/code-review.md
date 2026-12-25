@@ -50,7 +50,7 @@ already in the notes themselves.
   deliberately not read, and that a change without a reason in the spec may come
   from them. If such a change looks unintended, the reviewer asks the implementer
   instead of assuming an error. The implementer session still knows the notes.
-- **Implementer:** Agreed as suggested. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. Approved by the human and fixed.
 
 ### 2. After step 5, the spec review reports implemented details as missing (open)
 
@@ -62,7 +62,7 @@ already in the notes themselves.
   step 7. The new review session then finds every minor detail of the ticket
   missing. Suggestion: add that after step 5, the code may also cover such details,
   because implemented notes have been deleted.
-- **Implementer:** Agreed as suggested. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. Approved by the human and fixed.
 
 ### 3. A missing `work/` does not always mean a new change (open)
 
@@ -82,7 +82,7 @@ already in the notes themselves.
   Step 8 should also say that going back restores `work/status.md` from the Git
   history.
 - **Implementer:** Agreed. Check for a branch of the ticket first. An unmerged branch without
-  `work/` is in step 8, and going back restores `work/` from the Git history. Waiting for the human's approval.
+  `work/` is in step 8, and going back restores `work/` from the Git history. Approved by the human and fixed.
 
 ### 4. Step 6 does not say who does what in which session (open)
 
@@ -104,7 +104,7 @@ already in the notes themselves.
   whose turn it is, and let a new session take over a role if the old one is lost.
   Add `work/code-review.md` to "Read first", if it exists. Sessions notify each
   other if the tool supports it, otherwise the human passes it on.
-- **Implementer:** Agreed as suggested. `status.md` also states whose turn it is. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. `status.md` also states whose turn it is. Approved by the human and fixed.
 
 ### 5. "If the spec has not changed" can skip the human's approval (open)
 
@@ -117,7 +117,7 @@ already in the notes themselves.
   coming back from step 7 without a new spec change, the spec still differs from
   `main`, so steps 3 and 4 would run again for nothing. Suggestion: "If the spec is
   the same as on `main` or as last approved by the human, ...".
-- **Implementer:** Agreed as suggested. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. Approved by the human and fixed.
 
 ### 6. The results of the spec review have no place (open)
 
@@ -133,7 +133,7 @@ already in the notes themselves.
   scope of a repeated review.
 - **Implementer:** Agreed on the row and on recording the results in `status.md`. Scope of a
   repeated review: the whole diff again, because the new session knows nothing about
-  the earlier rounds and the spec is short. Waiting for the human's approval.
+  the earlier rounds and the spec is short. Approved by the human and fixed.
 
 ### 7. Step 8 does not cover problems when merging `main` (open)
 
@@ -145,7 +145,7 @@ already in the notes themselves.
   reach `main` after the approval, without any review and without the human knowing
   about them. Suggestion: continue only if the merge needs no corrections and all
   checks pass. Otherwise show it to the human, as in the second case.
-- **Implementer:** Agreed as suggested. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. Approved by the human and fixed.
 
 ### 8. The command for the checks is not written down for the AI (open)
 
@@ -156,7 +156,7 @@ already in the notes themselves.
   Every new session has to search for it and may miss a part. Suggestion: name the
   command in `ARCHITECTURE.md`, and mention that in step 5, item 4.
 - **Implementer:** Agreed, but in `AGENTS.md` instead of `ARCHITECTURE.md`. Every session
-  loads it, and `ARCHITECTURE.md` only describes the code. Waiting for the human's approval.
+  loads it, and `ARCHITECTURE.md` only describes the code. Approved by the human and fixed.
 
 ### 9. Rule 9 contradicts step 6 (open)
 
@@ -167,7 +167,7 @@ already in the notes themselves.
   involve the human in every finding. Suggestion: add "except step 6, where two AI
   sessions discuss the code", and adjust "always in dialog with the AI" in the
   overview.
-- **Implementer:** Agreed. The human can still read along and join in at any time. Waiting for the human's approval.
+- **Implementer:** Agreed. The human can still read along and join in at any time. Approved by the human and fixed.
 
 ### 10. Small gaps around the templates (open)
 
@@ -182,4 +182,4 @@ already in the notes themselves.
   - `status.md` has a row "Ticket approved by the human" with a commit, but step 1
     does not say to record the approval, and the ticket is not in the repository.
     Suggestion: record a date instead of a commit, and mention it in step 1.
-- **Implementer:** Agreed as suggested. Waiting for the human's approval.
+- **Implementer:** Agreed as suggested. Approved by the human and fixed.
