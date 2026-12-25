@@ -142,17 +142,21 @@ This is not yet the approval of the spec (step 4).
 
 Reviews, to be discussed with steps 3, 4, 6 and 7:
 
-- AI spec review (3), criteria under discussion:
-  - From the concept: consistent, clear, simple, in line with the project
-    goals, compliant with the security requirements.
-  - From the dialog so far: not too detailed, no important decision missing
-    (missing details are not a finding), everything from the ticket covered by
-    the spec or the implementation notes.
-  - New ideas: could the goal be reached in a simpler way? Can one tell whether
-    a requirement is met? Does the change have side effects on existing
-    features or stored data? Is each fact stated only once, with the same terms
-    everywhere? Are important decisions justified? Do the implementation notes
-    contain anything that belongs in the spec?
+- AI spec review (3), guiding questions:
+  1. **Is it the right solution?** Does it achieve the goal of the ticket and
+     fit the goals of the project? Is there a simpler way?
+  2. **Is it understandable?** Is it clear from the files alone what is meant
+     and why, and how to tell whether it is fulfilled?
+  3. **Does it fit the rest?** Are there contradictions, duplicates or
+     different terms for the same thing? Are there side effects on existing
+     features or stored data?
+  4. **Is everything in the right place?** Is everything from the ticket
+     covered by the spec or the implementation notes? Is an important decision
+     missing in the spec, or is it too detailed?
+  5. **Is it secure?** Does it comply with the security requirements, and does
+     it open up new risks?
+
+  Missing details are not a finding. "No findings" is a valid result.
 - Human spec review (4): every change to the spec.
 - AI code review (6): fulfills spec and notes, essentials tested? Secure?
   Simple, no duplicates? Behavior changes nobody asked for? Is the list of
