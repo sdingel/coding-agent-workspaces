@@ -48,3 +48,14 @@ everyone can still talk to the AI in their own language.
    know to understand the project, and what the AI must not decide on its own.
    Leave everything else to the implementation." It is accompanied by a short
    list of ideas, e.g. data model or interfaces.
+
+## Workflow
+
+1. **Always the full workflow, no short path.** Every ticket is first checked
+   against the spec. If the spec needs no change, that is the result of step 2,
+   and the spec reviews (steps 3 and 4) are done immediately, because reviews
+   look at changes and there are none.
+
+   Example: for "Button X should be red", check whether the spec says anything
+   about button colors. If so, it probably has to change. If not, there is
+   nothing to update.

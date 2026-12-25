@@ -16,10 +16,8 @@ None yet.
 
 To be settled one at a time before the scaffold is drafted:
 
-1. May changes that do not affect the spec (refactorings, bug fixes) take a
-   shorter path?
-2. What do the AI reviews check, and what does the human always review?
-3. Which files does `work/<ticket>/` really need?
+1. What do the AI reviews check, and what does the human always review?
+2. Which files does `work/<ticket>/` really need?
 
 Can wait until a project needs them: describing user interfaces, and creating
 a spec for existing software.
