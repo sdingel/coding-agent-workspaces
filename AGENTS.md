@@ -28,9 +28,10 @@ These are roles, not persons. The same person can be both developer and user.
 1. The developer is responsible for the spec, the AI for the implementation. The AI
    must not assume that the developer checks any particular part of the code.
 2. The spec (`spec/`) is binding. It changes only with the developer's approval, and
-   always before the code. `AGENTS.md` and `process/` are treated like the spec: what
-   the steps say about the spec also applies to them. The only exception is the
-   command for the checks, which can change in step 5.
+   always before the code. If a change affects `AGENTS.md` or `process/`, they are
+   treated like the spec: what the steps say about the spec also applies to them.
+   Otherwise they do not have to be read as part of the spec. The command for the
+   checks is an exception and can change in step 5.
 3. The spec leaves gaps on purpose. The AI decides such details itself and
    records them only in the code.
 4. The AI makes only unimportant decisions on its own and asks about important
@@ -93,7 +94,8 @@ for it.
 Every role has its own session. It is a separate session that starts with nothing but
 the files and that the developer can open and talk to. A subagent does not count. If
 there is nothing to do for a role, no session is started for it, and the current
-session continues.
+session continues. If there is nothing to implement, for example, the spec reviewer
+also does step 8.
 
 **A session stays open until the developer has approved its result:** the spec author
 and the spec reviewer until the approval in step 4, the implementer until the approval
@@ -101,8 +103,9 @@ in step 7, the code reviewer until the merge. "Open" means that the session can 
 resumed, not that it keeps running. If the workflow goes back to a role whose session
 is open, that session continues.
 
-If the workflow goes back to step 2 after the spec has been approved, all roles start
-with new sessions. Remove the old ones from `work/status.md`.
+If the workflow goes back to step 2 from step 5 or later, all roles start with new
+sessions, so that nobody works from memory of the old spec. Remove the old ones from
+`work/status.md`.
 
 To hand over to another role:
 

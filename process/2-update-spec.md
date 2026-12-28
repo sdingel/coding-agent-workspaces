@@ -12,7 +12,7 @@ and as much code as needed to judge feasibility.
 Work through the open entries and mark them as done. If
 `work/implementation-notes.md` already exists, only add to it, and check whether
 the existing notes still fit the changed spec. If you object to an entry, discuss it
-with the developer, not with the spec reviewer.
+with the developer, not with the spec reviewer, and record the outcome in the entry.
 
 ## Results
 

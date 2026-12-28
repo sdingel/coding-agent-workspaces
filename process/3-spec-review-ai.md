@@ -10,9 +10,13 @@ review is the diff; the rest is context. If you notice problems in unchanged
 parts, mention them to the developer, who can create a ticket for them.
 
 **When coming back after corrections,** review only what has changed since the last
-review. Check that the text is understandable on its own, without what you know from
-the dialog about the findings. After larger changes, the developer can ask for a new
-spec reviewer. A new session always reviews the whole diff.
+review, and compare it with the entries in `work/spec-change-requests.md`. Check that
+the text is understandable on its own, without what you know from the dialog about the
+findings.
+
+The same spec reviewer continues, although it is no longer completely unbiased,
+because a new one would reopen everything each time. After larger changes, the
+developer can ask for a new one, which then reviews the whole diff.
 
 ## Questions
 

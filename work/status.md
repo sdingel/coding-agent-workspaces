@@ -1,10 +1,10 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/3
-- **Current step:** 2. Update the spec
+- **Current step:** 3. Spec review by the AI
 - **Whose turn it is (step 6):** -
-- **Reason, if coming back from a later step:** findings of the spec review, see
-  `work/spec-change-requests.md`
+- **Reason, if coming back from a later step:** corrections after the first spec
+  review are done, see `work/spec-change-requests.md`
 
 ## Sessions
 

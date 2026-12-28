@@ -1,7 +1,8 @@
 # Step 8: Merge
 
 1. Check that the developer's approval of the result is recorded in `work/status.md`.
-   If there was nothing to implement, the approval of the spec is enough.
+   If there was nothing to implement, the approval of the spec is enough, and the spec
+   reviewer does this step.
 2. If `main` has changed in the meantime, merge it into the branch and run all
    checks again.
    - Continue if the changes do not affect each other, the merge needs no
