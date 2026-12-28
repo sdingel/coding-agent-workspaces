@@ -39,7 +39,8 @@ Missing details are not a finding. "No findings" is a valid result.
 
 Report all findings together, with duplicates merged. For each one, name the
 place, the problem, its severity and a suggestion. Then discuss them with the
-developer, who decides about every one, because the developer is responsible for the spec:
+developer, who decides about every one, because the developer is responsible for the
+spec:
 
 - **Fix it:** the developer says how.
 - **Leave it as is:** the spec gets a short explanation why. Otherwise every later

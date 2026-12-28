@@ -18,7 +18,7 @@ These are roles, not persons. The same person can be both developer and user.
 - `process/`: instructions for each step of the workflow.
 - `work/`: the state of the current change, so that every session can continue with
   nothing but the files. It exists only in the branch.
-  - `status.md`: current step, approvals, open questions
+  - `status.md`: current step, sessions, approvals, open questions
   - `implementation-notes.md`: input for the implementation that is too minor for
     the spec
 - `ARCHITECTURE.md`: a short overview of the code, once there is any.

@@ -48,7 +48,7 @@ repository. It can contain:
 
 | File | Content |
 | --- | --- |
-| `status.md` | current step, approvals, open questions |
+| `status.md` | current step, sessions, approvals, open questions |
 | `implementation-notes.md` | input for step 5 that is too minor for the spec |
 | `spec-change-requests.md` | input for step 2 when coming back from a later step |
 | `code-review.md` | the dialog between implementer and code reviewer in step 6 |
