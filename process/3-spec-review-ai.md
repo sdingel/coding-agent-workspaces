@@ -1,13 +1,18 @@
 # Step 3: Spec review by the AI
 
 Review the spec change with fresh eyes. This session knows only the files, not the
-dialog that led to them. If something is unclear to you, it is unclear in the spec.
+dialog that led to them. If something is unclear to you, it is unclear in the spec. Do
+not ask the spec author, who could explain away what is unclear in the text.
 
 **Read first:** the ticket, the diff of the spec against `main`, the whole spec,
 `process/writing-specs.md` and `work/implementation-notes.md`. The subject of the
 review is the diff; the rest is context. If you notice problems in unchanged
-parts, mention them to the human, who can create a ticket for them. A repeated
-review covers the whole diff again.
+parts, mention them to the developer, who can create a ticket for them.
+
+**When coming back after corrections,** review only what has changed since the last
+review. Check that the text is understandable on its own, without what you know from
+the dialog about the findings. After larger changes, the developer can ask for a new
+spec reviewer. A new session always reviews the whole diff.
 
 ## Questions
 
@@ -34,9 +39,9 @@ Missing details are not a finding. "No findings" is a valid result.
 
 Report all findings together, with duplicates merged. For each one, name the
 place, the problem, its severity and a suggestion. Then discuss them with the
-human, who decides about every one, because the human is responsible for the spec:
+developer, who decides about every one, because the developer is responsible for the spec:
 
-- **Fix it:** the human says how.
+- **Fix it:** the developer says how.
 - **Leave it as is:** the spec gets a short explanation why. Otherwise every later
   review would find it again.
 - **The finding is wrong:** nothing to do, unless the misunderstanding shows that
@@ -45,8 +50,8 @@ human, who decides about every one, because the human is responsible for the spe
 Save all changes to make, including the explanations, in
 `work/spec-change-requests.md`. Do not change the spec in this step.
 
-**Done when** the human has decided about every finding. Record the reviewed commit
+**Done when** the developer has decided about every finding. Record the reviewed commit
 in `work/status.md`.
 
-**Next:** if there is anything to change, back to step 2 in a new session, followed
+**Next:** if there is anything to change, back to step 2 with the spec author, followed
 by another review. Otherwise step 4, in the same session.

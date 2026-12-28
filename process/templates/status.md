@@ -3,19 +3,26 @@
 - **Ticket:** (link)
 - **Current step:** 1. Refine the ticket
 - **Whose turn it is (step 6):** -
-- **Implementer session (step 6):** -
-- **Reviewer session (step 6):** -
 - **Reason, if coming back from a later step:** -
+
+## Sessions
+
+| Role | Open session and how to reach it |
+| --- | --- |
+| Spec author | - |
+| Spec reviewer | - |
+| Implementer | - |
+| Code reviewer | - |
 
 ## Approvals and reviews
 
 | What | Commit (ticket: date) |
 | --- | --- |
-| Ticket approved by the human | - |
+| Ticket approved by the developer | - |
 | Spec reviewed by the AI | - |
-| Spec approved by the human | - |
+| Spec approved by the developer | - |
 | Code reviewed by the AI | - |
-| Result approved by the human | - |
+| Result approved by the developer | - |
 
 ## Results of the spec review
 

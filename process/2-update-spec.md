@@ -1,9 +1,9 @@
 # Step 2: Update the spec
 
-Develop the change together with the human in an open dialog. Start with goals and
+Develop the change together with the developer in an open dialog. Start with goals and
 ideas; details follow naturally towards the end. Contribute your own thoughts,
 alternatives and concerns. Do not draft a finished proposal and then ask about
-every detail. Draft a complete proposal only if the human asks for one.
+every detail. Draft a complete proposal only if the developer asks for one.
 
 **Read first:** the ticket, the affected spec files, `process/writing-specs.md`,
 and as much code as needed to judge feasibility.
@@ -11,7 +11,8 @@ and as much code as needed to judge feasibility.
 **When coming back from a later step,** also read `work/spec-change-requests.md`.
 Work through the open entries and mark them as done. If
 `work/implementation-notes.md` already exists, only add to it, and check whether
-the existing notes still fit the changed spec.
+the existing notes still fit the changed spec. If you object to an entry, discuss it
+with the developer, not with the spec reviewer.
 
 ## Results
 
@@ -27,9 +28,9 @@ the existing notes still fit the changed spec.
 At the end, summarize the spec changes and the notes. If the spec does not change,
 say so and give the reason in one sentence.
 
-**Done when** the human agrees that everything has been discussed. This is not yet
+**Done when** the developer agrees that everything has been discussed. This is not yet
 the approval of the spec.
 
-**Next:** step 3, in a new session. If the spec is the same as on `main` or as last
-approved by the human, steps 3 and 4 are done immediately, and step 5 follows in a
-new session.
+**Next:** step 3, with the spec reviewer. If the spec is the same as on `main` or as
+last approved by the developer, steps 3 and 4 are done immediately, and step 5 follows
+with the implementer.
