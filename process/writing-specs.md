@@ -20,12 +20,12 @@ These are ideas, not requirements:
 | User interface | layout or interaction follows a specific idea |
 | Security | there are users, permissions or sensitive data |
 | Technical decisions | a choice should not change freely, e.g. language or database |
-| Libraries | the human wants to decide which ones are used |
+| Libraries | the developer wants to decide which ones are used |
 
 If the spec lists libraries, it says whether the list is complete or names only
 the important ones. A library that does not fit the list is a spec change.
 
-Preferences on code style belong here only if the human really wants to
+Preferences on code style belong here only if the developer really wants to
 prescribe something. Otherwise a formatter and the existing code set the style.
 
 ## How to write it

@@ -1,18 +1,17 @@
 # Step 6: Checks and code review by the AI
 
 The AI is responsible for the code, so it goes through the rounds of review and
-correction on its own. The human can read along at any time.
+correction on its own. The developer can read along at any time.
 
-1. The implementer session runs all automated checks of the project and fixes
+1. The implementer runs all automated checks of the project and fixes
    errors until everything passes.
-2. A new session reviews the code. Implementer and reviewer then discuss the
-   findings. Both sessions stay the same across all rounds.
+2. The code reviewer reviews the code. Implementer and reviewer then discuss the
+   findings. Both sessions stay the same across all rounds, also after findings from
+   step 7.
 3. After corrections, the checks run again.
 
-`work/status.md` always states whose turn it is. Commit and push before handing
-over, and notify the other session if your tool supports it. For this, both sessions
-record in `work/status.md` how they can be reached. Otherwise ask the human to pass
-it on. The command for the checks is in `AGENTS.md`.
+`work/status.md` always states whose turn it is. Hand over as described in
+`AGENTS.md`, which also contains the command for the checks.
 
 ## Review
 
@@ -20,7 +19,7 @@ it on. The command for the checks is in `AGENTS.md`.
 help of `ARCHITECTURE.md`, and `work/code-review.md`, if it exists. The subject of
 the review is the diff; the rest is context. After a later correction, only what
 has changed since the last review is reviewed. If you notice problems in unchanged
-parts, mention them to the human.
+parts, mention them to the developer.
 
 Go through the questions one after the other, in this order. Record the result for
 each one briefly in `work/code-review.md`, even if there are no findings.
@@ -54,11 +53,11 @@ The dialog takes place in `work/code-review.md`, see
   closes a finding, and only if the fix or the reason is really convincing.
 - If an objection is convincing but the reason is not visible in the code, the
   implementer adds it as a code comment.
-- If they do not agree on a finding after two exchanges, the human decides.
-- If there is a problem in the spec itself, the human decides. Agreed changes go
+- If they do not agree on a finding after two exchanges, the developer decides.
+- If there is a problem in the spec itself, the developer decides. Agreed changes go
   into `work/spec-change-requests.md`, and the workflow goes back to step 2.
 
 **Done when** all findings are closed and all checks pass. Record the reviewed
 commit in `work/status.md`.
 
-**Next:** step 7, in the reviewer session.
+**Next:** step 7, in the code reviewer session.
