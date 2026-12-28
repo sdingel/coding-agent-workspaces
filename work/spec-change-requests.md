@@ -13,7 +13,8 @@ Input for step 2 when coming back from a later step.
   sessions if the workflow goes back to step 2 "after step 4 is done", instead of
   "after the spec has been approved". This also covers a spec that did not change.
   Outcome: worded as "from step 5 or later", because step 4 is also done when the
-  developer has listed findings, and then the open sessions continue.
+  developer has listed findings, and then the open sessions continue. The developer
+  agreed.
 - [x] (step 3, finding 4) `AGENTS.md`, "Roles and sessions", and step 3: add one
   sentence each with the reason why the same spec reviewer continues although it is no
   longer completely unbiased, and why all sessions are new after step 4.
