@@ -1,7 +1,7 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/3
-- **Current step:** 4. Spec review by the developer
+- **Current step:** 8. Merge (nothing to implement, steps 5 to 7 are done)
 - **Whose turn it is (step 6):** -
 - **Reason, if coming back from a later step:** -
 
@@ -20,7 +20,7 @@
 | --- | --- |
 | Ticket approved by the developer | 2026-12-28 |
 | Spec reviewed by the AI | 2b5a55b |
-| Spec approved by the developer | - |
+| Spec approved by the developer | f3279a0 |
 | Code reviewed by the AI | - |
 | Result approved by the developer | - |
 
