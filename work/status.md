@@ -1,9 +1,10 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/3
-- **Current step:** 3. Spec review by the AI
+- **Current step:** 2. Update the spec
 - **Whose turn it is (step 6):** -
-- **Reason, if coming back from a later step:** -
+- **Reason, if coming back from a later step:** findings of the spec review, see
+  `work/spec-change-requests.md`
 
 ## Sessions
 
@@ -19,14 +20,15 @@
 | What | Commit (ticket: date) |
 | --- | --- |
 | Ticket approved by the developer | 2026-12-28 |
-| Spec reviewed by the AI | - |
+| Spec reviewed by the AI | 18848a7, with 6 findings |
 | Spec approved by the developer | - |
 | Code reviewed by the AI | - |
 | Result approved by the developer | - |
 
 ## Results of the spec review
 
-Reviewed state: 18848a7. The developer has not decided about the findings yet.
+Reviewed state: 18848a7. The developer decided to fix all findings as
+suggested.
 
 1. Is it the right solution? Yes, it achieves the goal of the ticket. Finding 6
 2. Is it understandable? Findings 1 and 4
@@ -66,4 +68,4 @@ Findings:
 
 ## Open questions
 
-- The developer decides about findings 1 to 6 of the spec review.
+-
