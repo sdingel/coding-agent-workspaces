@@ -1,7 +1,7 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/5
-- **Current step:** 3. Spec review by the AI
+- **Current step:** 4. Spec review by the developer
 - **Whose turn it is (step 6):** -
 - **Reason, if coming back from a later step:** -
 
@@ -19,14 +19,15 @@
 | What | Commit (ticket: date) |
 | --- | --- |
 | Ticket approved by the developer | 2026-12-29 |
-| Spec reviewed by the AI | dff533e |
+| Spec reviewed by the AI | 7f157de |
 | Spec approved by the developer | - |
 | Code reviewed by the AI | - |
 | Result approved by the developer | - |
 
 ## Results of the spec review
 
-See `work/spec-change-requests.md` for the findings.
+First review (dff533e): 9 findings, all decided, see `work/spec-change-requests.md`.
+Second review (7f157de), only the corrections: no findings.
 
 1. Is it the right solution? No findings
 2. Is it understandable? Findings 5, 8 and 9
