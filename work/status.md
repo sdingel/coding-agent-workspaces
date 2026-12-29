@@ -19,18 +19,20 @@
 | What | Commit (ticket: date) |
 | --- | --- |
 | Ticket approved by the developer | 2026-12-29 |
-| Spec reviewed by the AI | - |
+| Spec reviewed by the AI | dff533e |
 | Spec approved by the developer | - |
 | Code reviewed by the AI | - |
 | Result approved by the developer | - |
 
 ## Results of the spec review
 
-1. Is it the right solution? -
-2. Is it understandable? -
-3. Does it fit the rest? -
-4. Is everything in the right place? -
-5. Is it secure? -
+See `work/spec-change-requests.md` for the findings.
+
+1. Is it the right solution? No findings
+2. Is it understandable? Findings 5, 8 and 9
+3. Does it fit the rest? Finding 7
+4. Is everything in the right place? Findings 2, 3 and 6
+5. Is it secure? Findings 1 and 4
 
 ## Progress of the implementation
 
@@ -38,6 +40,7 @@
 
 ## Open questions
 
+- The developer has to decide about the nine findings of the review.
 - The developer has to check the points that `work/concept.md` lists as proposed by the
   AI, now in the new texts.
 
