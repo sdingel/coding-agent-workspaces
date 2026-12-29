@@ -12,6 +12,8 @@ new texts for `AGENTS.md` and `process/` are based on it. Deleted with `work/`.
   avoids approving long texts without really checking them.
 - The AI reviews the spec and gives hints. It names problems and possible approaches,
   but does not supply text for the spec.
+- The developer is free to decide what the spec contains and how detailed it is. The
+  workflow does not prescribe topics such as the data model or interfaces.
 - Tickets stay, as an explicit history. They are short. Commit messages contain the
   ticket number.
 - `work/` stays, because the AI cannot always access tickets. The developer can then
@@ -31,6 +33,10 @@ Confirm these with the developer when drafting the texts.
 
 - Whoever writes does not review, and whoever reviews does not change anything.
 - Hints from the AI are suggestions, those from the developer are binding.
+- What the developer wants to control is in the spec. The AI decides everything else.
+- The responsibilities stay separate, but not the time: "build it" means "enough to
+  start", not "finished". It is normal that the spec grows during coding. For every
+  affected part, the spec comes first, then the code. At the merge, both agree.
 - There is no separate approval of the ticket or the spec.
 - Problems are solved where they are noticed, without going back formally.
 
@@ -39,7 +45,7 @@ Confirm these with the developer when drafting the texts.
 - On request, the AI may make mechanical changes to the spec: spelling, translation,
   renaming.
 - Missing details are not a finding, unless the AI would have to ask about them
-  anyway (see below). "No findings" is a valid result.
+  during coding (see below). "No findings" is a valid result.
 - The AI points out if a change is too large. Criteria: the developer can try out the
   result in one go, and the title works without "and".
 
@@ -47,15 +53,19 @@ Confirm these with the developer when drafting the texts.
 
 - Coding starts in a new session that knows only the files. It first reports what is
   unclear or contradictory in the spec.
-- The AI always asks about stored data, security and permissions, external interfaces,
-  new dependencies, and domain rules that are not in the spec. It decides other
-  details itself.
+- A gap in the spec means that the AI decides. It asks only if the spec is unclear or
+  contradictory, if a decision is expensive or hard to reverse, or if existing behavior
+  would change without a reason in the spec or the notes.
+- A project can add its own rules to the spec, e.g. "Ask before changing the data
+  model". There is no fixed list of topics.
 - It lists its own decisions that a user would notice. The fresh review session looks
   for decisions missing from the list.
 - The review is normally one round: the fresh session delivers a list, the coding
   session works through it, and the developer decides disputes.
-- The developer tries out the result, compares it with the spec, and reads only
-  critical parts of the code.
+- The review checks the code against everything the spec says, and always checks
+  security.
+- The developer tries out the result and goes through the list of the AI's decisions.
+  Reading code is optional.
 - If a request contradicts the spec, the developer changes the spec first.
 
 ### Tickets
