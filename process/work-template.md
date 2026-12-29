@@ -6,7 +6,7 @@
 
 - [ ] Spec and notes approved by the developer
 - [ ] Code and tests written, all checks pass
-- [ ] Reviewed by a new session, all findings done
+- [ ] Reviewed by a subagent, all findings done
 - [ ] Pull request created
 - [ ] Result approved by the developer
 

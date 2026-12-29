@@ -20,6 +20,8 @@ new texts for `AGENTS.md` and `process/` are based on it. Deleted with `work/`.
 - The description of the process stays short, about as long as a one-page summary.
 - The list of the AI's decisions is in `WORK.md` until the approval, and afterwards in
   the message of the commit that deletes the file. The pull request does not repeat it.
+- A subagent reviews the code instead of a separate session, so that the developer has
+  only one contact. Without subagents, a new session does it.
 - Tickets stay, as an explicit history. They are short. Commit messages contain the
   ticket number.
 - The state of the change stays in a file, because the AI cannot always access tickets.
@@ -37,7 +39,7 @@ Confirm these with the developer when drafting the texts.
 | | Specifying | Coding |
 | --- | --- | --- |
 | Writes | developer | AI |
-| Reviews | AI, in dialog | automated checks, a fresh AI session, then the developer |
+| Reviews | AI, in dialog | automated checks, a subagent, then the developer |
 | Ends with | explicit approval by the developer | explicit approval by the developer, then merge |
 
 - Whoever writes does not review, and whoever reviews does not change anything.
@@ -71,9 +73,9 @@ Confirm these with the developer when drafting the texts.
   would change without a reason in the spec or the notes.
 - A project can add its own rules to the spec, e.g. "Ask before changing the data
   model". There is no fixed list of topics.
-- It lists its own decisions that a user would notice. The fresh review session looks
+- It lists its own decisions that a user would notice. The subagent looks
   for decisions missing from the list.
-- The review is normally one round: the fresh session delivers a list, the coding
+- The review is normally one round: the subagent delivers a list, the coding
   session works through it, and the developer decides disputes.
 - The review checks the code against everything in the spec and the notes, and always
   checks security.
@@ -107,7 +109,7 @@ Confirm these with the developer when drafting the texts.
    pull request. The developer can then see the diff, and CI can build a product to try
    out.
 2. The developer tries out the result. Findings are discussed in the dialog, and the AI
-   corrects them in the same pull request. After larger corrections, a fresh session
+   corrects them in the same pull request. After larger corrections, a subagent
    reviews again.
 3. The developer explicitly approves the result.
 4. The AI deletes `WORK.md` and moves the list of its decisions to the commit message.

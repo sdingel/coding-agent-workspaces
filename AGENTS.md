@@ -61,16 +61,18 @@ branch and its task. The AI starts it, or asks the developer to do so.
 2. It writes **code and tests** in the style of the existing code. The tests cover the
    essentials of the spec. It updates `ARCHITECTURE.md` and runs the checks until they
    all pass.
-3. **Another new session reviews** the code. A subagent that starts without any knowledge
-   of the dialog is also enough. It changes nothing, but writes its findings to `WORK.md`:
+3. A **subagent reviews** the code. It gets nothing but the branch and its task, so that
+   it is unbiased. It changes nothing, but reports its findings to the coding session,
+   which records them in `WORK.md`. If your tool has no subagents, a new session does the
+   review.
    - Does the code do everything the spec and the notes ask for, and is that tested? Has
      any other behavior changed?
    - Is it secure?
    - Is it simple and understandable, without duplicates?
    - Are decisions missing from the list in `WORK.md` (rule 2)?
 
-   The coding session fixes each finding or objects to it. If the sessions disagree, the
-   developer decides. One round is normally enough.
+   The coding session fixes the findings. If it disagrees with one, the developer
+   decides. One round is normally enough.
 4. The AI creates the **pull request** with a short summary and a link to the ticket. It
    explains how to try out the result.
 5. The developer **tries out the result** and goes through the AI's decisions in

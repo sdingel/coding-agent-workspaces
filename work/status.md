@@ -1,7 +1,7 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/5
-- **Current step:** 2. Update the spec (texts drafted, the developer has not agreed yet)
+- **Current step:** 3. Spec review by the AI
 - **Whose turn it is (step 6):** -
 - **Reason, if coming back from a later step:** -
 
@@ -10,7 +10,7 @@
 | Role | Open session and how to reach it |
 | --- | --- |
 | Spec author | https://claude.ai/code/session_019skvZmdHWCUNSkLgadJAXV |
-| Spec reviewer | - |
+| Spec reviewer | subagent of the spec author, as requested by the developer |
 | Implementer | - |
 | Code reviewer | - |
 
