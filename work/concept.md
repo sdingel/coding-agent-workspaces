@@ -18,6 +18,8 @@ new texts for `AGENTS.md` and `process/` are based on it. Deleted with `work/`.
 - Specifying ends with the explicit approval by the developer. The AI does not start
   coding before that.
 - The description of the process stays short, about as long as a one-page summary.
+- The list of the AI's decisions is in `WORK.md` until the approval, and afterwards in
+  the message of the commit that deletes the file. The pull request does not repeat it.
 - Tickets stay, as an explicit history. They are short. Commit messages contain the
   ticket number.
 - The state of the change stays in a file, because the AI cannot always access tickets.
@@ -84,7 +86,7 @@ Confirm these with the developer when drafting the texts.
 - A ticket is the starting point, not a step. It has a title and one to three
   sentences on why and what for, plus a few optional bullet points.
 - The ticket says why, the spec says what applies afterwards, and the pull request says
-  what has changed and what the AI has decided.
+  what has changed.
 - The developer writes tickets. The AI creates one only on request, equally short.
 - If a bug already contradicts the spec, the spec does not change, and the developer can
   approve the start of the coding immediately.
@@ -103,7 +105,7 @@ Confirm these with the developer when drafting the texts.
 
 1. When the checks pass and the findings of the AI review are done, the AI creates the
    pull request. The developer can then see the diff, and CI can build a product to try
-   out. The description lists the decisions of the AI.
+   out.
 2. The developer tries out the result. Findings are discussed in the dialog, and the AI
    corrects them in the same pull request. After larger corrections, a fresh session
    reviews again.
@@ -113,6 +115,9 @@ Confirm these with the developer when drafting the texts.
    the result, the developer checks it again.
 5. The developer merges.
 
+- The list of the AI's decisions is not binding. If a decision should last, the developer
+  adds it to the spec before the approval. With a squash merge, the text of the commit
+  message has to be kept.
 - Recommended for each project: CI prevents the merge as long as `WORK.md` exists.
 - The AI only needs the local repository. If it cannot push or create the pull request,
   the developer does, and the AI provides the text.
