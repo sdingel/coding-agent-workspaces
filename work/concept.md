@@ -14,6 +14,10 @@ new texts for `AGENTS.md` and `process/` are based on it. Deleted with `work/`.
   but does not supply text for the spec.
 - The developer is free to decide what the spec contains and how detailed it is. The
   workflow does not prescribe topics such as the data model or interfaces.
+- The developer decides whether a change needs a change to the spec.
+- Specifying ends with the explicit approval by the developer. The AI does not start
+  coding before that.
+- The description of the process stays short, about as long as a one-page summary.
 - Tickets stay, as an explicit history. They are short. Commit messages contain the
   ticket number.
 - `work/` stays, because the AI cannot always access tickets. The developer can then
@@ -29,19 +33,23 @@ Confirm these with the developer when drafting the texts.
 | --- | --- | --- |
 | Writes | developer | AI |
 | Reviews | AI, in dialog | automated checks, a fresh AI session, then the developer |
-| Ends with | "build it" | merge |
+| Ends with | explicit approval by the developer | merge |
 
 - Whoever writes does not review, and whoever reviews does not change anything.
 - Hints from the AI are suggestions, those from the developer are binding.
 - What the developer wants to control is in the spec. The AI decides everything else.
-- The responsibilities stay separate, but not the time: "build it" means "enough to
-  start", not "finished". It is normal that the spec grows during coding. For every
+- The responsibilities stay separate, but not the time: the approval means "enough
+  to start", not "finished". It is normal that the spec grows during coding. For every
   affected part, the spec comes first, then the code. At the merge, both agree.
-- There is no separate approval of the ticket or the spec.
+- The ticket needs no approval. Later changes to the spec need no new approval, because
+  the developer makes them.
 - Problems are solved where they are noticed, without going back formally.
 
 ### Specifying
 
+- Specifying is never skipped, but can be very short. The developer changes the spec if
+  needed, and names further instructions for the coding in the dialog. The AI records
+  them in `work/change.md`. The approval covers both.
 - On request, the AI may make mechanical changes to the spec: spelling, translation,
   renaming.
 - Missing details are not a finding, unless the AI would have to ask about them
@@ -62,8 +70,8 @@ Confirm these with the developer when drafting the texts.
   for decisions missing from the list.
 - The review is normally one round: the fresh session delivers a list, the coding
   session works through it, and the developer decides disputes.
-- The review checks the code against everything the spec says, and always checks
-  security.
+- The review checks the code against everything in the spec and the notes, and always
+  checks security.
 - The developer tries out the result and goes through the list of the AI's decisions.
   Reading code is optional.
 - If a request contradicts the spec, the developer changes the spec first.
@@ -75,7 +83,8 @@ Confirm these with the developer when drafting the texts.
 - The ticket says why, the spec says what applies afterwards, and the pull request says
   what has changed and what the AI has decided.
 - The developer writes tickets. The AI creates one only on request, equally short.
-- If a bug already contradicts the spec, coding starts immediately.
+- If a bug already contradicts the spec, the spec does not change, and the developer can
+  approve the start of the coding immediately.
 
 ### `work/change.md`
 
@@ -85,9 +94,15 @@ Confirm these with the developer when drafting the texts.
   decisions of the AI, open questions and findings.
 - During the change, the file counts, not the ticket.
 - Before the merge, the AI deletes `work/` and moves the list of its decisions to the
-  commit message. It creates the pull request, or gives the developer the text for it.
+  commit message.
+- The pull request is created at the end, after the developer has accepted the result
+  and `work/` has been deleted. The AI creates it, or gives the developer the text for
+  it. The developer merges.
 - The AI only needs the local repository. If it cannot push, the developer does.
 
 ### Size of the rules
 
-All rules fit on one or two pages in `AGENTS.md`.
+`AGENTS.md` contains the whole process on one or two pages, for humans and the AI.
+`process/` only keeps `writing-specs.md` and a template for `change.md`. The files for
+the eight steps and `process/README.md` are deleted; its section on using the scaffold
+in a new project moves elsewhere.
