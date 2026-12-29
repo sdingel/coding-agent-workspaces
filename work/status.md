@@ -1,7 +1,7 @@
 # Status
 
 - **Ticket:** https://github.com/sdingel/coding-agent-workspaces/issues/5
-- **Current step:** 2. Update the spec (the discussion so far is in `work/concept.md`, no texts drafted yet)
+- **Current step:** 2. Update the spec (texts drafted, the developer has not agreed yet)
 - **Whose turn it is (step 6):** -
 - **Reason, if coming back from a later step:** -
 
@@ -38,4 +38,11 @@
 
 ## Open questions
 
--
+- The developer has to check the points that `work/concept.md` lists as proposed by the
+  AI, now in the new texts.
+
+## Which rules apply to this change
+
+This change still follows the old process, which this branch deletes. Read it with
+`git show origin/main:AGENTS.md` and `git show origin/main:process/<file>`. The subject
+of the review is the diff of `AGENTS.md` and `process/`.

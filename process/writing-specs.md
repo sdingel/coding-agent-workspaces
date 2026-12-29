@@ -1,13 +1,15 @@
 # Writing specs
 
+Tips for the developer, who writes the spec.
+
 ## What belongs in the spec
 
-> Specify what a developer needs to know to understand the project, and what the
-> AI must not decide on its own. Leave everything else to the implementation.
+> Specify what someone needs to know to understand the project, and what you want to
+> control. Leave everything else to the AI.
 
-Every project decides for itself what it specifies. A new project starts with
-one or a few files and adds more when a need shows up. For example, once data is
-stored permanently, it may be time to specify the data model.
+You decide what that is. A new project starts with one or a few files and adds more
+when a need shows up. For example, once data is stored permanently, it may be time to
+specify the data model.
 
 These are ideas, not requirements:
 
@@ -21,6 +23,9 @@ These are ideas, not requirements:
 | Security | there are users, permissions or sensitive data |
 | Technical decisions | a choice should not change freely, e.g. language or database |
 | Libraries | the developer wants to decide which ones are used |
+
+If you want to have a say in something without specifying it, write that down as well,
+e.g. "Ask before changing the data model".
 
 If the spec lists libraries, it says whether the list is complete or names only
 the important ones. A library that does not fit the list is a spec change.
