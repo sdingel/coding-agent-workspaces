@@ -22,6 +22,8 @@ new texts for `AGENTS.md` and `process/` are based on it. Deleted with `work/`.
   the message of the commit that deletes the file. The pull request does not repeat it.
 - A subagent reviews the code instead of a separate session, so that the developer has
   only one contact. Without subagents, a new session does it.
+- Everything except the spec is code, including `AGENTS.md` and `process/`.
+- Everything important from the ticket that is not in the spec goes into the notes.
 - Tickets stay, as an explicit history. They are short. Commit messages contain the
   ticket number.
 - The state of the change stays in a file, because the AI cannot always access tickets.
@@ -99,7 +101,7 @@ Confirm these with the developer when drafting the texts.
   would be too narrow for the contents.
 - This single file replaces the directory `work/` and its four files. The AI creates and
   maintains it. It exists only in the branch.
-- Contents: ticket number and copied ticket text, notes, progress as a checklist,
+- Contents: ticket number and link (the text only if the AI cannot read the ticket), notes, progress as a checklist,
   decisions of the AI, open questions and findings.
 - During the change, the file counts, not the ticket.
 

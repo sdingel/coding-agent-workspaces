@@ -17,23 +17,24 @@ The AI decides everything else.
 | `spec/` | the spec, starting with `spec/README.md` | developer |
 | `ARCHITECTURE.md` | short overview of the code, once there is any; not binding | AI |
 | `WORK.md` | everything about the current change; exists only in its branch | AI |
-| `process/` | template for `WORK.md`, tips for writing specs and for new projects | see rule 8 |
+| `process/` | template for `WORK.md`, tips for writing specs and for new projects | AI (rule 8) |
 
 Every change has a ticket and its own branch. When you start a session, switch to the
 branch of the change and read `WORK.md`. It shows what to do next. If there is no
-branch yet, begin with phase 1. If the branch has commits but no `WORK.md`, the change is
-approved and only has to be merged.
+`WORK.md` yet, begin with phase 1. If a commit that is not on `main` has deleted it, the
+change is approved and only has to be merged.
 
 ## Phase 1: Specifying
 
 1. The developer writes a short **ticket**: a title and one to three sentences on what
    should change and why. The AI creates the branch, named after the ticket number and a
-   few keywords, e.g. `12-export-invoices`. It creates `WORK.md` from
-   `process/work-template.md` and copies the ticket into it. If the AI cannot read the
-   ticket, the developer provides the number and the text.
+   few keywords, e.g. `12-export-invoices`, and `WORK.md` from `process/work-template.md`.
+   If the AI cannot read the ticket, the developer provides the number and the text, and
+   the AI copies the text into `WORK.md`.
 2. The developer changes the **spec** if needed. They decide whether that is necessary,
    what the spec contains and how detailed it is. They give any other instructions for
-   the coding in the dialog, and the AI records them as notes in `WORK.md`.
+   the coding in the dialog, and the AI records them as notes in `WORK.md`. The notes also
+   contain everything important from the ticket that is not in the spec.
 3. The AI **reviews** the changes to the spec and the notes:
    - Are they understandable and free of contradictions, also with the rest of the spec
      and the existing code?
@@ -64,7 +65,7 @@ branch and its task. The AI starts it, or asks the developer to do so.
 3. A **subagent reviews** the code. It gets nothing but the branch and its task, so that
    it is unbiased. It changes nothing, but reports its findings to the coding session,
    which records them in `WORK.md`. If your tool has no subagents, a new session does the
-   review.
+   review and writes its findings to `WORK.md` itself.
    - Does the code do everything the spec and the notes ask for, and is that tested? Has
      any other behavior changed?
    - Is it secure?
@@ -92,9 +93,9 @@ approve it again.
 1. **First the spec, then the code.** If the developer wants something that contradicts
    the spec, or something important is missing in it, the developer changes the spec
    first. This needs no new approval. When a change is merged, spec and code agree.
-2. **Gaps in the spec are allowed.** The AI fills them itself and lists decisions that a
-   user would notice in `WORK.md`. If a decision should last, the developer adds it to
-   the spec.
+2. **Gaps in the spec are allowed.** The AI fills them itself. In `WORK.md`, it lists
+   the decisions that a user would notice or that affect security. If a decision should
+   last, the developer adds it to the spec.
 3. **The AI asks only if**
    - the spec is unclear or contradictory,
    - a decision is expensive or hard to reverse,
@@ -103,17 +104,18 @@ approve it again.
 4. **Problems are solved where they are noticed.** Nobody has to go back to an earlier
    step. If the AI notices a problem that does not belong to the change, it tells the
    developer. It creates a ticket for it only on request, and a short one.
-5. **What exists only in the chat is lost.** The AI keeps `WORK.md` up to date, so that a
-   new session can continue at any time.
+5. **What exists only in the chat is lost.** The AI keeps `WORK.md` up to date, and
+   commits and pushes after every step, so that a new session can continue at any time.
 6. **Git:** Every commit message contains the ticket number. The AI may commit and push
    to the branch of the change without asking. It never pushes to `main`, never
    force-pushes and never merges a pull request. If it cannot push or create the pull
    request, the developer does, and the AI provides the text.
 7. **Language:** Everything in the repository and on GitHub is in English. The dialog can
    be in any language.
-8. **`AGENTS.md` and `process/`** change only with the developer's approval, but the AI
-   may write the text.
+8. **Everything except the spec is code**, including `AGENTS.md` and `process/`. The AI
+   changes these two only with the developer's approval.
 
 ## Checks
 
-Command that runs all automated checks: none yet. The AI keeps this command up to date.
+Command that runs all automated checks: none yet. If it changes, the AI
+updates it here with the developer's approval.

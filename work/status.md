@@ -40,7 +40,6 @@ See `work/spec-change-requests.md` for the findings.
 
 ## Open questions
 
-- The developer has to decide about the nine findings of the review.
 - The developer has to check the points that `work/concept.md` lists as proposed by the
   AI, now in the new texts.
 

@@ -1,6 +1,6 @@
 # 12: Export invoices
 
-(ticket text, copied)
+(link to the ticket, or its text if the AI cannot read the ticket)
 
 ## Progress
 
