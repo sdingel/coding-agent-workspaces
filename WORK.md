@@ -5,7 +5,7 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
 ## Progress
 
 - [x] Spec and notes approved by the developer
-- [ ] Code and tests written, all checks pass
+- [x] Code and tests written, all checks pass (there are no automated checks yet)
 - [ ] Reviewed by a subagent, all findings done
 - [ ] Pull request created
 - [ ] Result approved by the developer

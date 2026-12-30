@@ -19,8 +19,13 @@ The AI decides everything else.
 | `WORK.md` | everything about the current change; exists only in its branch | AI |
 | `process/` | template for `WORK.md`, tips for writing specs and for new projects | AI (rule 8) |
 
-Every change has a ticket and its own branch. When you start a session, switch to the
-branch of the change and read `WORK.md`. It shows what to do next. If there is no
+Every session starts as a free dialog about the project, until the developer names a
+ticket or branch to work on. In a free dialog, the AI changes nothing in the repository.
+If the developer asks for a change without a ticket, the AI asks for one or offers to
+create it.
+
+Every change has a ticket and its own branch. As soon as the session is about a change,
+switch to its branch and read `WORK.md`. It shows what to do next. If there is no
 `WORK.md` yet, begin with phase 1. If a commit that is not on `main` has deleted it, the
 change is approved and only has to be merged.
 
@@ -29,8 +34,9 @@ change is approved and only has to be merged.
 1. The developer writes a short **ticket**: a title and one to three sentences on what
    should change and why. The AI creates the branch, named after the ticket number and a
    few keywords, e.g. `12-export-invoices`, and `WORK.md` from `process/work-template.md`.
-   If the AI cannot read the ticket, the developer provides the number and the text, and
-   the AI copies the text into `WORK.md`.
+   This name takes precedence over any default branch naming of the AI's tool. If the AI
+   cannot read the ticket, the developer provides the number and the text, and the AI
+   copies the text into `WORK.md`.
 2. The developer changes the **spec** if needed. They decide whether that is necessary,
    what the spec contains and how detailed it is. They give any other instructions for
    the coding in the dialog, and the AI records them as notes in `WORK.md`. The notes also
@@ -107,9 +113,11 @@ approve it again.
 5. **What exists only in the chat is lost.** The AI keeps `WORK.md` up to date, and
    commits and pushes after every step, so that a new session can continue at any time.
 6. **Git:** Every commit message contains the ticket number. The AI may commit and push
-   to the branch of the change without asking. It never pushes to `main`, never
-   force-pushes and never merges a pull request. If it cannot push or create the pull
-   request, the developer does, and the AI provides the text.
+   to the branch of the change without asking, even if its tool prescribes another branch.
+   If the tool blocks the branch of the change, the AI tells the developer and does not
+   switch to another branch on its own. It never pushes to `main`, never force-pushes and
+   never merges a pull request. If it cannot push or create the pull request, the
+   developer does, and the AI provides the text.
 7. **Language:** Everything in the repository and on GitHub is in English. The dialog can
    be in any language.
 8. **Everything except the spec is code**, including `AGENTS.md` and `process/`. The AI
