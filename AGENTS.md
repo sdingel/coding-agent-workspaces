@@ -79,8 +79,9 @@ branch and its task. The AI starts it, or asks the developer to do so.
 
    The coding session fixes the findings. If it disagrees with one, the developer
    decides. One round is normally enough.
-4. The AI creates the **pull request** with a short summary and a link to the ticket. It
-   explains how to try out the result.
+4. The AI creates the **pull request** with a short summary and a reference to the
+   ticket that, if possible, closes it on merge, e.g. "Closes #12". It explains how to
+   try out the result.
 5. The developer **tries out the result** and goes through the AI's decisions in
    `WORK.md`. Reading the code is optional. Corrections are discussed in the dialog and
    made in the same pull request. After larger ones, step 3 is repeated.
