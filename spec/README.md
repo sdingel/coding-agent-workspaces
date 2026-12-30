@@ -1,11 +1,12 @@
-# Project name
+# Coding Agent Workspaces
 
 <!-- Entry point of the spec. Replace the placeholders and drop what the project
 does not need. See process/writing-specs.md. -->
 
 ## Goals
 
-What the software is for, and what it is deliberately not for.
+This Tool makes it easy to create and manage workspaces for AI-based software development. The workspaces are isolated against each other and the host system to a certain degree, so the AI agent can operate freely and efficiently in its workspace.
+
 
 ## Key ideas
 
