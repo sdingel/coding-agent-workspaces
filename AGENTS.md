@@ -34,9 +34,9 @@ change is approved and only has to be merged.
 1. The developer writes a short **ticket**: a title and one to three sentences on what
    should change and why. The AI creates the branch, named after the ticket number and a
    few keywords, e.g. `12-export-invoices`, and `WORK.md` from `process/work-template.md`.
-   This name takes precedence over any default branch naming of the AI's tool. If the AI
-   cannot read the ticket, the developer provides the number and the text, and the AI
-   copies the text into `WORK.md`.
+   The branch name takes precedence over any default branch naming of the AI's tool. If
+   the AI cannot read the ticket, the developer provides the number and the text, and the
+   AI copies the text into `WORK.md`.
 2. The developer changes the **spec** if needed. They decide whether that is necessary,
    what the spec contains and how detailed it is. They give any other instructions for
    the coding in the dialog, and the AI records them as notes in `WORK.md`. The notes also
@@ -114,10 +114,10 @@ approve it again.
    commits and pushes after every step, so that a new session can continue at any time.
 6. **Git:** Every commit message contains the ticket number. The AI may commit and push
    to the branch of the change without asking, even if its tool prescribes another branch.
-   If the tool blocks the branch of the change, the AI tells the developer and does not
-   switch to another branch on its own. It never pushes to `main`, never force-pushes and
-   never merges a pull request. If it cannot push or create the pull request, the
-   developer does, and the AI provides the text.
+   If the tool technically blocks the branch of the change, the AI tells the developer and
+   does not switch to another branch on its own. It never pushes to `main`, never
+   force-pushes and never merges a pull request. If it cannot push or create the pull
+   request, the developer does, and the AI provides the text.
 7. **Language:** Everything in the repository and on GitHub is in English. The dialog can
    be in any language.
 8. **Everything except the spec is code**, including `AGENTS.md` and `process/`. The AI

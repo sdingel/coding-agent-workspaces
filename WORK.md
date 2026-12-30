@@ -45,3 +45,9 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
   Decided by the developer, see the notes.
 - [x] How is a free dialog distinguished from the process? Decided by the developer, see
   the notes.
+- [x] Review: rule 6 lacked "technically", so a mere instruction of the tool could be read
+  as a block. Fixed.
+- [x] Review: "This name" in phase 1, step 1 was ambiguous. Fixed.
+- [ ] Review: "until the developer names a ticket or branch to work on" does not literally
+  cover a coding session started by the AI. This is text approved by the developer, so the
+  developer decides. Possible wording: "until a ticket or branch to work on is named".
