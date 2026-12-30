@@ -6,6 +6,8 @@ The intention is that the vision is realized in multiple tickets, and each ticke
 # Description of the tool to develop
 The tool makes it easy to create, manage (and delete) workspaces for AI-based development. The workspaces are isolated from each other to a certain degree. Inside each workspace, a coding agent can operate freely (with some limitations). The tool shall support different agents, at least [Pi](https://pi.dev/) and Claude Code.
 
+The isolation between the workspaces is container-based und does not implement a complete separation. It provides protection against accidental change of another workspace by an agent, but does not securely guard against infected agents or other malware. Thefore, the developer and/or the owner of the protected data or code must decide whether the level of protection is sufficient. (At least it is better than letting all agents on the local file systen directly.)
+
 A workspace is connected to a Git repository (GitHub or a different git server).
 
 A workspace is created from a template or image defined for a project/repository. This image contains the required development tools (like a JDK and Maven for a Java project) and also tools required by the AI (like ripgrep).
