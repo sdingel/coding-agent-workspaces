@@ -6,8 +6,8 @@ https://github.com/sdingel/coding-agent-workspaces/issues/9
 
 - [x] Spec and notes approved by the developer
 - [x] Code and tests written, all checks pass (there are no checks yet)
-- [ ] Reviewed by a subagent, all findings done
-- [ ] Pull request created
+- [x] Reviewed by a subagent, all findings done
+- [x] Pull request created: https://github.com/sdingel/coding-agent-workspaces/pull/10
 - [ ] Result approved by the developer
 
 ## Notes
@@ -28,3 +28,4 @@ https://github.com/sdingel/coding-agent-workspaces/issues/9
 - Wording suggested by the AI in the dialog, not prescribed: "The AI creates the **pull
   request** with a short summary and a phrase such as "Closes #12", so that GitHub closes
   the ticket on merge."
+- [x] Review by a subagent: no findings.
