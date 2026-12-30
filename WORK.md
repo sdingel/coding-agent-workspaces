@@ -34,3 +34,15 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
 - [ ] Review of the notes: what should the AI do if its tool technically blocks the branch
   of the change? Suggestion: it tells the developer and does not switch to another branch
   on its own.
+- [ ] Developer: how is a free dialog distinguished from the process? Suggestion: every
+  session is a free dialog until the developer names a ticket or branch to work on. This
+  also means rewording "When you start a session, switch to the branch of the change",
+  which currently assumes that every session is about a change. Suggested text, replacing
+  the text for dialogs in the notes:
+
+  > Every session starts as a free dialog about the project, until the developer names a
+  > ticket or branch to work on. In a free dialog, the AI changes nothing in the
+  > repository. If the developer asks for a change without a ticket, the AI asks for one or
+  > offers to create it.
+  >
+  > As soon as the session is about a change, switch to its branch and read `WORK.md`.
