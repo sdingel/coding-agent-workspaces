@@ -6,7 +6,7 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
 
 - [x] Spec and notes approved by the developer
 - [x] Code and tests written, all checks pass (there are no automated checks yet)
-- [ ] Reviewed by a subagent, all findings done
+- [x] Reviewed by a subagent, all findings done
 - [x] Pull request created
 - [ ] Result approved by the developer
 
@@ -20,14 +20,13 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
   change without asking, so extend it instead of adding a second rule.
 - If the tool technically blocks the branch of the change, the AI tells the developer and
   does not switch to another branch on its own.
-- Every session is a free dialog until the developer names a ticket or branch to work on.
+- Every session is a free dialog until a ticket or branch to work on is named.
   The sentence "When you start a session, switch to the branch of the change and read
   `WORK.md`" assumes that every session is about a change, so it is reworded. Text
   approved by the developer:
 
-  > Every session starts as a free dialog about the project, until the developer names a
-  > ticket or branch to work on. In a free dialog, the AI changes nothing in the
-  > repository. If the developer asks for a change without a ticket, the AI asks for one or
+  > Every session starts as a free dialog about the project, until a ticket or branch to
+  > work on is named. In a free dialog, the AI changes nothing in the repository. If the developer asks for a change without a ticket, the AI asks for one or
   > offers to create it.
   >
   > As soon as the session is about a change, switch to its branch and read `WORK.md`.
@@ -48,6 +47,6 @@ https://github.com/sdingel/coding-agent-workspaces/issues/7
 - [x] Review: rule 6 lacked "technically", so a mere instruction of the tool could be read
   as a block. Fixed.
 - [x] Review: "This name" in phase 1, step 1 was ambiguous. Fixed.
-- [ ] Review: "until the developer names a ticket or branch to work on" does not literally
-  cover a coding session started by the AI. This is text approved by the developer, so the
-  developer decides. Possible wording: "until a ticket or branch to work on is named".
+- [x] Review: "until the developer names a ticket or branch to work on" does not literally
+  cover a coding session started by the AI. Decided by the developer: neutral wording,
+  "until a ticket or branch to work on is named".

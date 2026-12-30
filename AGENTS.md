@@ -19,10 +19,9 @@ The AI decides everything else.
 | `WORK.md` | everything about the current change; exists only in its branch | AI |
 | `process/` | template for `WORK.md`, tips for writing specs and for new projects | AI (rule 8) |
 
-Every session starts as a free dialog about the project, until the developer names a
-ticket or branch to work on. In a free dialog, the AI changes nothing in the repository.
-If the developer asks for a change without a ticket, the AI asks for one or offers to
-create it.
+Every session starts as a free dialog about the project, until a ticket or branch to work
+on is named. In a free dialog, the AI changes nothing in the repository. If the developer
+asks for a change without a ticket, the AI asks for one or offers to create it.
 
 Every change has a ticket and its own branch. As soon as the session is about a change,
 switch to its branch and read `WORK.md`. It shows what to do next. If there is no
