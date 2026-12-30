@@ -67,4 +67,5 @@ Minor:
 - [ ] Vision: agents must not be able to reach the web interface, or they could approve
       their own requests to other zones.
 - [ ] Vision: REST alone does not fit live output or a terminal in the web interface.
-- [ ] Spelling mistakes in both files. The AI corrects them on request.
+- [x] Spelling mistakes in both files. Corrected by the AI on request, without changing
+      the content.

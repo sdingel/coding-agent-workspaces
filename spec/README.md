@@ -5,7 +5,7 @@ does not need. See process/writing-specs.md. -->
 
 ## Goals
 
-This Tool makes it easy to create and manage workspaces for AI-based software development. The workspaces are isolated against each other and the host system to a certain degree, so the AI agent can operate freely and efficiently in its workspace.
+This tool makes it easy to create and manage workspaces for AI-based software development. The workspaces are isolated from each other and the host system to a certain degree, so the AI agent can operate freely and efficiently in its workspace.
 
 
 ## Key ideas
